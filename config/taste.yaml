@@ -6,129 +6,118 @@
 
 favorite_albums:
   # ── 슈게이즈 / 드림팝 / 포스트록 / 슬로코어
-  - { artist: Slowdive, album: Souvlaki }
-  - { artist: My Bloody Valentine, album: Loveless }
-  - { artist: The Jesus and Mary Chain, album: Psychocandy }
-  - { artist: Deafheaven, album: Sunbather }
-  - { artist: Sigur Rós, album: Ágætis byrjun }
-  - { artist: Sigur Rós, album: "( )" }
-  - { artist: Slint, album: Spiderland }
-  - { artist: Tortoise, album: TNT }
-  - { artist: Have a Nice Life, album: Deathconsciousness }
-  - { artist: Yo La Tengo, album: I Can Hear the Heart Beating as One }
-  - { artist: Sun Kil Moon, album: April }
-  - { artist: American Football, album: American Football }
-  - { artist: Asian Glow, album: "11100011" }
-
+  - { artist: "Slowdive", album: "Souvlaki" }
+  - { artist: "My Bloody Valentine", album: "Loveless" }
+  - { artist: "The Jesus and Mary Chain", album: "Psychocandy" }
+  - { artist: "Deafheaven", album: "Sunbather" }
+  - { artist: "Sigur Rós", album: "Ágætis byrjun" }
+  - { artist: "Sigur Rós", album: "( )" }
+  - { artist: "Slint", album: "Spiderland" }
+  - { artist: "Tortoise", album: "TNT" }
+  - { artist: "Have a Nice Life", album: "Deathconsciousness" }
+  - { artist: "Yo La Tengo", album: "I Can Hear the Heart Beating as One" }
+  - { artist: "Sun Kil Moon", album: "April" }
+  - { artist: "American Football", album: "American Football" }
+  - { artist: "Asian Glow", album: "11100011" }
   # ── 얼터너티브 / 인디 / 아트록
-  - { artist: Radiohead, album: OK Computer }
-  - { artist: Radiohead, album: In Rainbows }
-  - { artist: Radiohead, album: The Bends }
-  - { artist: The Smashing Pumpkins, album: Siamese Dream }
-  - { artist: The Smashing Pumpkins, album: Mellon Collie and the Infinite Sadness }
-  - { artist: Sonic Youth, album: Daydream Nation }
-  - { artist: Deftones, album: Around the Fur }
-  - { artist: Deftones, album: White Pony }
-  - { artist: Arcade Fire, album: Funeral }
-  - { artist: The Strokes, album: Is This It }
-  - { artist: The Strokes, album: Room on Fire }
-  - { artist: The Strokes, album: The New Abnormal }
-  - { artist: "Black Country, New Road", album: Ants From Up There }
-  - { artist: Geese, album: Getting Killed }
-  - { artist: Cameron Winter, album: Heavy Metal }
-  - { artist: Magdalena Bay, album: Imaginal Disk }
-  - { artist: Yves Tumor, album: Heaven to a Tortured Mind }
-  - { artist: Xiu Xiu, album: A Promise }
-  - { artist: Swans, album: Soundtracks for the Blind }
-  - { artist: Damien Rice, album: O }
-
+  - { artist: "Radiohead", album: "OK Computer" }
+  - { artist: "Radiohead", album: "In Rainbows" }
+  - { artist: "Radiohead", album: "The Bends" }
+  - { artist: "The Smashing Pumpkins", album: "Siamese Dream" }
+  - { artist: "The Smashing Pumpkins", album: "Mellon Collie and the Infinite Sadness" }
+  - { artist: "Sonic Youth", album: "Daydream Nation" }
+  - { artist: "Deftones", album: "Around the Fur" }
+  - { artist: "Deftones", album: "White Pony" }
+  - { artist: "Arcade Fire", album: "Funeral" }
+  - { artist: "The Strokes", album: "Is This It" }
+  - { artist: "The Strokes", album: "Room on Fire" }
+  - { artist: "The Strokes", album: "The New Abnormal" }
+  - { artist: "Black Country, New Road", album: "Ants From Up There" }
+  - { artist: "Geese", album: "Getting Killed" }
+  - { artist: "Cameron Winter", album: "Heavy Metal" }
+  - { artist: "Magdalena Bay", album: "Imaginal Disk" }
+  - { artist: "Yves Tumor", album: "Heaven to a Tortured Mind" }
+  - { artist: "Xiu Xiu", album: "A Promise" }
+  - { artist: "Swans", album: "Soundtracks for the Blind" }
+  - { artist: "Damien Rice", album: "O" }
   # ── 포스트펑크 / 프로토펑크 / 크라우트록
-  - { artist: Joy Division, album: Unknown Pleasures }
-  - { artist: Wire, album: Pink Flag }
-  - { artist: Gang of Four, album: Entertainment! }
-  - { artist: Television, album: Marquee Moon }
-  - { artist: The Smiths, album: The Queen Is Dead }
-  - { artist: The Smiths, album: Hatful of Hollow }
-  - { artist: The Velvet Underground, album: The Velvet Underground & Nico }
-  - { artist: The Velvet Underground, album: Loaded }
-  - { artist: Can, album: Tago Mago }
-  - { artist: Can, album: Ege Bamyasi }
-  - { artist: Fugazi, album: Instrument Soundtrack }
-
+  - { artist: "Joy Division", album: "Unknown Pleasures" }
+  - { artist: "Wire", album: "Pink Flag" }
+  - { artist: "Gang of Four", album: "Entertainment!" }
+  - { artist: "Television", album: "Marquee Moon" }
+  - { artist: "The Smiths", album: "The Queen Is Dead" }
+  - { artist: "The Smiths", album: "Hatful of Hollow" }
+  - { artist: "The Velvet Underground", album: "The Velvet Underground & Nico" }
+  - { artist: "The Velvet Underground", album: "Loaded" }
+  - { artist: "Can", album: "Tago Mago" }
+  - { artist: "Can", album: "Ege Bamyasi" }
+  - { artist: "Fugazi", album: "Instrument Soundtrack" }
   # ── 일렉트로닉 / 트립합 / 빅비트
-  - { artist: Portishead, album: Dummy }
-  - { artist: Air, album: Moon Safari }
-  - { artist: DJ Shadow, album: Endtroducing..... }
-  - { artist: The Chemical Brothers, album: Surrender }
-  - { artist: The Chemical Brothers, album: Dig Your Own Hole }
-  - { artist: Machine Girl, album: WLFGRL }
-
+  - { artist: "Portishead", album: "Dummy" }
+  - { artist: "Air", album: "Moon Safari" }
+  - { artist: "DJ Shadow", album: "Endtroducing....." }
+  - { artist: "The Chemical Brothers", album: "Surrender" }
+  - { artist: "The Chemical Brothers", album: "Dig Your Own Hole" }
+  - { artist: "Machine Girl", album: "WLFGRL" }
   # ── 블랙메탈
-  - { artist: Burzum, album: Filosofem }
-
+  - { artist: "Burzum", album: "Filosofem" }
   # ── 익스페리멘탈 힙합 / 클라우드랩 / 언더그라운드 랩
-  - { artist: Death Grips, album: The Money Store }
-  - { artist: JPEGMAFIA, album: I LAY DOWN MY LIFE FOR YOU }
-  - { artist: Ol' Dirty Bastard, album: "Return to the 36 Chambers: The Dirty Version" }
-  - { artist: Kanye West, album: Graduation }
-  - { artist: Kanye West, album: My Beautiful Dark Twisted Fantasy }
-  - { artist: Kanye West, album: The Life of Pablo }
-  - { artist: Kanye West, album: ye }
-  - { artist: Don Toliver, album: Octane }
-  - { artist: Yung Lean, album: Jonatan }
-  - { artist: Yung Lean, album: Stranger }
-  - { artist: Bladee, album: Cold Visions }
-  - { artist: Bladee & Ecco2k, album: Crest }
-  - { artist: Ecco2k, album: E }
-  - { artist: Sematary, album: Rainbow Bridge }
-  - { artist: Jane Remover, album: Teen Week }
-  - { artist: Fakemink, album: Terrified }
-  - { artist: Fakemink, album: The Boy Who Cried Terrified }
-  - { artist: Fakemink, album: London's Saviour }
-  - { artist: Bassvictim, album: Basspunk }
-  - { artist: Slayr, album: Half Blood }
-  - { artist: Lucy Bedroque, album: Fête de la Vanille }
-  - { artist: Bl4ck M4rket C4rt, album: Today I Lay Down }
-  - { artist: Matt Proxy, album: Trojan Horse }
-  - { artist: Puresnow, album: Get Out of My Head }
-  - { artist: Honeydip, album: Another Sunny Day }
-  - { artist: Summer 2000, album: John Krasinski }
-
+  - { artist: "Death Grips", album: "The Money Store" }
+  - { artist: "JPEGMAFIA", album: "I LAY DOWN MY LIFE FOR YOU" }
+  - { artist: "Ol' Dirty Bastard", album: "Return to the 36 Chambers: The Dirty Version" }
+  - { artist: "Kanye West", album: "Graduation" }
+  - { artist: "Kanye West", album: "My Beautiful Dark Twisted Fantasy" }
+  - { artist: "Kanye West", album: "The Life of Pablo" }
+  - { artist: "Kanye West", album: "ye" }
+  - { artist: "Don Toliver", album: "Octane" }
+  - { artist: "Yung Lean", album: "Jonatan" }
+  - { artist: "Yung Lean", album: "Stranger" }
+  - { artist: "Bladee", album: "Cold Visions" }
+  - { artist: "Bladee & Ecco2k", album: "Crest" }
+  - { artist: "Ecco2k", album: "E" }
+  - { artist: "Sematary", album: "Rainbow Bridge" }
+  - { artist: "Jane Remover", album: "Teen Week" }
+  - { artist: "Fakemink", album: "Terrified" }
+  - { artist: "Fakemink", album: "The Boy Who Cried Terrified" }
+  - { artist: "Fakemink", album: "London's Saviour" }
+  - { artist: "Bassvictim", album: "Basspunk" }
+  - { artist: "Slayr", album: "Half Blood" }
+  - { artist: "Lucy Bedroque", album: "Fête de la Vanille" }
+  - { artist: "Bl4ck M4rket C4rt", album: "Today I Lay Down" }
+  - { artist: "Matt Proxy", album: "Trojan Horse" }
+  - { artist: "Puresnow", album: "Get Out of My Head" }
+  - { artist: "Honeydip", album: "Another Sunny Day" }
+  - { artist: "Summer 2000", album: "John Krasinski" }
   # ── R&B / 소울 / 펑크
-  - { artist: Frank Ocean, album: Blonde }
-  - { artist: Daniel Caesar, album: Never Enough }
-  - { artist: Steve Lacy, album: Oh Yeah? }
-  - { artist: James Brown, album: Black Caesar }
-
+  - { artist: "Frank Ocean", album: "Blonde" }
+  - { artist: "Daniel Caesar", album: "Never Enough" }
+  - { artist: "Steve Lacy", album: "Oh Yeah?" }
+  - { artist: "James Brown", album: "Black Caesar" }
   # ── 재즈
-  - { artist: Bobby Timmons, album: This Here Is Bobby Timmons }
-  - { artist: Wayne Shorter, album: Speak No Evil }
-  - { artist: Herbie Hancock, album: Maiden Voyage }
-
+  - { artist: "Bobby Timmons", album: "This Here Is Bobby Timmons" }
+  - { artist: "Wayne Shorter", album: "Speak No Evil" }
+  - { artist: "Herbie Hancock", album: "Maiden Voyage" }
   # ── 일본
-  - { artist: betcover!!, album: 時間 }
-  - { artist: betcover!!, album: 馬 }
-  - { artist: Fishmans, album: 空中キャンプ }
-  - { artist: Lily Chou-Chou, album: 呼吸 }
-  - { artist: 椎名林檎 (Sheena Ringo), album: 勝訴ストリップ }
-  - { artist: 椎名林檎 (Sheena Ringo), album: 日出処 }
-  - { artist: Mass of the Fermenting Dregs, album: ワールドイズユアーズ }
-  - { artist: Lamp, album: 恋人へ }
-  - { artist: Blgtz, album: チルコ }
-  - { artist: Ear, album: The Most Dear and the Future }
-
+  - { artist: "betcover!!", album: "時間" }
+  - { artist: "betcover!!", album: "馬" }
+  - { artist: "Fishmans", album: "空中キャンプ" }
+  - { artist: "Lily Chou-Chou", album: "呼吸" }
+  - { artist: "椎名林檎 (Sheena Ringo)", album: "勝訴ストリップ" }
+  - { artist: "椎名林檎 (Sheena Ringo)", album: "日出処" }
+  - { artist: "Mass of the Fermenting Dregs", album: "ワールドイズユアーズ" }
+  - { artist: "Lamp", album: "恋人へ" }
+  - { artist: "Blgtz", album: "チルコ" }
+  - { artist: "Ear", album: "The Most Dear and the Future" }
   # ── 한국
-  - { artist: 이장혁, album: 이장혁 Vol. 1 }
-  - { artist: 못 (Mot), album: 비선형 }
-  - { artist: 언니네 이발관, album: 가장 보통의 존재 }
-  - { artist: 전자양, album: Day Is Far Too Long }
-  - { artist: 전람회, album: Exhibition }
-
+  - { artist: "이장혁", album: "이장혁 Vol. 1" }
+  - { artist: "못 (Mot)", album: "비선형" }
+  - { artist: "언니네 이발관", album: "가장 보통의 존재" }
+  - { artist: "전자양", album: "Day Is Far Too Long" }
+  - { artist: "전람회", album: "Exhibition" }
   # ── 기타
-  - { artist: Satellite Lovers, album: Sons of 1973 }
-  - { artist: Pitcher 56, album: Her Abiding Memory }
-  - { artist: What Is Your Name?, album: The Now Now and Never }
-
+  - { artist: "Satellite Lovers", album: "Sons of 1973" }
+  - { artist: "Pitcher 56", album: "Her Abiding Memory" }
+  - { artist: "What Is Your Name?", album: "The Now Now and Never" }
 # 앨범은 정하지 않았지만 좋아하는 아티스트
 favorite_artists:
   - Bassvictim
