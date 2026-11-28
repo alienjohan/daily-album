@@ -8,19 +8,19 @@
 # 분위기를 추가하거나 지워도 돼요.
 moods:
   - id: banger
-    label: "🔥 신나는 뱅어"
+    label: "Banger"
     description: "볼륨 키우고 싶은 에너지 넘치는 앨범. 랩, 레이지, 디지코어, 빅비트, 노이즈록, 펑크 등 장르 상관없이 신나는 것"
   - id: melancholy
-    label: "🌙 우울할 때"
+    label: "Melancholy"
     description: "가라앉고 싶은 밤에 듣는 우울하고 내성적인 앨범. 슬로코어, 새드코어, 다크 앰비언트, 우울한 포크 등"
   - id: rain
-    label: "🌧 비 올 때"
+    label: "Rainy Day"
     description: "창밖에 비가 내릴 때 어울리는 축축하고 차분한 앨범. 트립합, 드림팝, 재즈, 포스트록 등"
   - id: snow
-    label: "❄️ 눈 올 때"
+    label: "Snow Day"
     description: "눈 내리는 겨울날 어울리는 고요하고 차갑지만 아름다운 앨범. 앰비언트, 아이슬란드/북유럽 감성, 슈게이즈, 앰비언트 팝 등"
   - id: warm
-    label: "☀️ 따뜻할 때"
+    label: "Warm Day"
     description: "햇살 좋고 따뜻한 날 어울리는 밝고 포근한 앨범. 시티팝, 소울, 보사노바, 선샤인 팝, 인디팝 등"
 
 # 분위기마다 몇 개의 후보를 받을지 (Apple Music 에 없는 경우를 대비한 예비 후보)
