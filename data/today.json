@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T00:00:00+09:00",
+  "moods": [
+    { "id": "banger", "label": "🔥 신나는 뱅어" },
+    { "id": "melancholy", "label": "🌙 우울할 때" },
+    { "id": "rain", "label": "🌧 비 올 때" },
+    { "id": "snow", "label": "❄️ 눈 올 때" },
+    { "id": "warm", "label": "☀️ 따뜻할 때" }
+  ],
+  "picks": {
+    "banger": {
+      "mood": "banger",
+      "mood_label": "🔥 신나는 뱅어",
+      "artist": "Lightning Bolt",
+      "album": "Wonderful Rainbow",
+      "year": 2003,
+      "genres": ["Noise Rock", "Math Rock"],
+      "reason": "(첫 실행 전 예시) Death Grips 의 폭발력을 드럼과 베이스 둘만으로 내는 노이즈록이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/88/38/b98838fc-e2a7-c052-ed77-69594ace08e8/501_3000_300dpi.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/wonderful-rainbow/1462800875"
+    },
+    "melancholy": {
+      "mood": "melancholy",
+      "mood_label": "🌙 우울할 때",
+      "artist": "Duster",
+      "album": "Stratosphere",
+      "year": 1998,
+      "genres": ["Slowcore", "Space Rock"],
+      "reason": "(첫 실행 전 예시) Have a Nice Life 와 Sun Kil Moon 사이 어딘가의 먹먹한 질감이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/87/0c/4e870c4a-f447-2c91-5b7a-53eabb2eb9a1/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/stratosphere/1388806946"
+    },
+    "rain": {
+      "mood": "rain",
+      "mood_label": "🌧 비 올 때",
+      "artist": "Bark Psychosis",
+      "album": "Hex",
+      "year": 1994,
+      "genres": ["Post-Rock", "Art Pop"],
+      "reason": "(첫 실행 전 예시) Talk Talk 이후 포스트록의 원형 같은 앨범으로, Slint 와 Tortoise 를 좋아한다면 꼭 들어볼 만해요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/63/ea/cd63ea51-e1f3-04ae-4c9b-87807d92ee55/05099923723559.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/hex/714204335"
+    },
+    "snow": {
+      "mood": "snow",
+      "mood_label": "❄️ 눈 올 때",
+      "artist": "múm",
+      "album": "Finally We Are No One",
+      "year": 2002,
+      "genres": ["Folktronica", "Glitch Pop"],
+      "reason": "(첫 실행 전 예시) Sigur Rós 의 아이슬란드 감성을 더 작고 따뜻한 전자음으로 담은 앨범이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b1/a2/60/b1a26020-0ea1-6bf4-635b-a2d9aeade1f0/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/finally-we-are-no-one/285318218"
+    },
+    "warm": {
+      "mood": "warm",
+      "mood_label": "☀️ 따뜻할 때",
+      "artist": "Haruomi Hosono, Shigeru Suzuki & Tatsuro Yamashita",
+      "album": "PACIFIC",
+      "year": 1978,
+      "genres": ["Exotica", "City Pop"],
+      "reason": "(첫 실행 전 예시) Air 의 Moon Safari 처럼 햇살 같은 사운드를 일본 시티팝 거장들이 만든 리조트 음악이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/26/d8/7126d88b-7cf5-5ba5-7043-f1d26a8dd87f/jacket_MHXX00766B00Z_550.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/pacific/1538790131"
+    }
+  }
+}
