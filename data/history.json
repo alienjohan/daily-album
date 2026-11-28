@@ -28,5 +28,35 @@
     "mood": "warm",
     "artist": "김현철",
     "album": "김현철 Vol. 1"
+  },
+  {
+    "date": "2026-11-28",
+    "mood": "banger",
+    "artist": "Hella",
+    "album": "Hold Your Horse Is"
+  },
+  {
+    "date": "2026-11-28",
+    "mood": "melancholy",
+    "artist": "Bedhead",
+    "album": "WhatFunLifeWas"
+  },
+  {
+    "date": "2026-11-28",
+    "mood": "rain",
+    "artist": "Hood",
+    "album": "Cold House"
+  },
+  {
+    "date": "2026-11-28",
+    "mood": "snow",
+    "artist": "amiina",
+    "album": "Kurr"
+  },
+  {
+    "date": "2026-11-28",
+    "mood": "warm",
+    "artist": "佐藤博",
+    "album": "Awakening"
   }
 ]
