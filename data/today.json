@@ -1,68 +1,102 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T00:00:00+09:00",
+  "generated_at": "2026-11-28T16:15:15+09:00",
   "moods": [
-    { "id": "banger", "label": "🔥 신나는 뱅어" },
-    { "id": "melancholy", "label": "🌙 우울할 때" },
-    { "id": "rain", "label": "🌧 비 올 때" },
-    { "id": "snow", "label": "❄️ 눈 올 때" },
-    { "id": "warm", "label": "☀️ 따뜻할 때" }
+    {
+      "id": "banger",
+      "label": "🔥 신나는 뱅어"
+    },
+    {
+      "id": "melancholy",
+      "label": "🌙 우울할 때"
+    },
+    {
+      "id": "rain",
+      "label": "🌧 비 올 때"
+    },
+    {
+      "id": "snow",
+      "label": "❄️ 눈 올 때"
+    },
+    {
+      "id": "warm",
+      "label": "☀️ 따뜻할 때"
+    }
   ],
   "picks": {
     "banger": {
       "mood": "banger",
       "mood_label": "🔥 신나는 뱅어",
-      "artist": "Lightning Bolt",
-      "album": "Wonderful Rainbow",
-      "year": 2003,
-      "genres": ["Noise Rock", "Math Rock"],
-      "reason": "(첫 실행 전 예시) Death Grips 의 폭발력을 드럼과 베이스 둘만으로 내는 노이즈록이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/88/38/b98838fc-e2a7-c052-ed77-69594ace08e8/501_3000_300dpi.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/wonderful-rainbow/1462800875"
+      "artist": "Kinski",
+      "album": "Alpine Static",
+      "year": 2005,
+      "genres": [
+        "Noise Rock",
+        "Post-Rock",
+        "Space Rock"
+      ],
+      "reason": "듣고 싶다던 Kinski의 가장 폭발적인 앨범으로, Daydream Nation의 기타 노이즈와 Tago Mago식 반복 그루브가 정면으로 충돌해요. 볼륨을 끝까지 올리면 Sub Pop 시절 사이키 노이즈의 진가가 드러나요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d24/h16/s06.dupkywju.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/alpine-static/73516285"
     },
     "melancholy": {
       "mood": "melancholy",
       "mood_label": "🌙 우울할 때",
-      "artist": "Duster",
-      "album": "Stratosphere",
-      "year": 1998,
-      "genres": ["Slowcore", "Space Rock"],
-      "reason": "(첫 실행 전 예시) Have a Nice Life 와 Sun Kil Moon 사이 어딘가의 먹먹한 질감이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/87/0c/4e870c4a-f447-2c91-5b7a-53eabb2eb9a1/cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/stratosphere/1388806946"
+      "artist": "Codeine",
+      "album": "Frigid Stars",
+      "year": 1990,
+      "genres": [
+        "Slowcore",
+        "Sadcore"
+      ],
+      "reason": "Spiderland와 같은 시기에 태어난 슬로코어의 원형으로, 느리고 무거운 기타가 바닥까지 가라앉게 해요. April의 쓸쓸함을 더 차갑게 만든 느낌이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/de/64/44/de644421-3f43-c823-84cc-14a199a0137a/s05.hxswddlp.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/us/album/frigid-stars/3243660"
     },
     "rain": {
       "mood": "rain",
       "mood_label": "🌧 비 올 때",
-      "artist": "Bark Psychosis",
-      "album": "Hex",
-      "year": 1994,
-      "genres": ["Post-Rock", "Art Pop"],
-      "reason": "(첫 실행 전 예시) Talk Talk 이후 포스트록의 원형 같은 앨범으로, Slint 와 Tortoise 를 좋아한다면 꼭 들어볼 만해요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/63/ea/cd63ea51-e1f3-04ae-4c9b-87807d92ee55/05099923723559.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/hex/714204335"
+      "artist": "Bowery Electric",
+      "album": "Beat",
+      "year": 1996,
+      "genres": [
+        "Trip Hop",
+        "Post-Rock",
+        "Dream Pop"
+      ],
+      "reason": "Dummy의 축축한 비트와 Souvlaki의 몽롱한 기타가 만난 숨은 명반이에요. 비 오는 창밖과 완벽하게 어울리는 흐릿한 질감이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/45/0b/69/450b6959-d7d9-8742-4844-4eff9d149974/dj.jzgswlui.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/beat/40883207"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "❄️ 눈 올 때",
-      "artist": "múm",
-      "album": "Finally We Are No One",
-      "year": 2002,
-      "genres": ["Folktronica", "Glitch Pop"],
-      "reason": "(첫 실행 전 예시) Sigur Rós 의 아이슬란드 감성을 더 작고 따뜻한 전자음으로 담은 앨범이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b1/a2/60/b1a26020-0ea1-6bf4-635b-a2d9aeade1f0/cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/finally-we-are-no-one/285318218"
+      "artist": "Lovesliescrushing",
+      "album": "Bloweyelashwish",
+      "year": 1993,
+      "genres": [
+        "Shoegaze",
+        "Ambient Pop",
+        "Dream Pop"
+      ],
+      "reason": "Loveless의 소리 벽을 눈보라처럼 흩뿌린 듯한 극단적 드림팝이에요. 멜로디가 하얗게 녹아내려 눈 오는 날에 완벽해요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/5e/bd/3e5ebddf-f491-1070-4181-39097312856a/54379.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/bloweyelashwish/1813959100"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "☀️ 따뜻할 때",
-      "artist": "Haruomi Hosono, Shigeru Suzuki & Tatsuro Yamashita",
-      "album": "PACIFIC",
-      "year": 1978,
-      "genres": ["Exotica", "City Pop"],
-      "reason": "(첫 실행 전 예시) Air 의 Moon Safari 처럼 햇살 같은 사운드를 일본 시티팝 거장들이 만든 리조트 음악이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/26/d8/7126d88b-7cf5-5ba5-7043-f1d26a8dd87f/jacket_MHXX00766B00Z_550.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/pacific/1538790131"
+      "artist": "김현철",
+      "album": "김현철 Vol. 1",
+      "year": 1989,
+      "genres": [
+        "City Pop",
+        "Korean Ballad",
+        "Soft Rock"
+      ],
+      "reason": "'춘천가는 기차'가 실린 한국 시티팝의 출발점으로, 전람회 좋아하는 90년대 가요 감성에 햇살을 더해요. Lamp의 恋人へ처럼 포근해요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/08/07/360807fe-0b67-358b-4812-58c442975537/cover_KM0021147_1.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/%EA%B9%80%ED%98%84%EC%B2%A0-vol-1-%EC%98%A4%EB%9E%9C%EB%A7%8C%EC%97%90-%EB%8F%99%EB%84%A4/1804595366"
     }
   }
 }

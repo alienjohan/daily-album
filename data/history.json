@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "date": "2026-11-28",
+    "mood": "banger",
+    "artist": "Kinski",
+    "album": "Alpine Static"
+  },
+  {
+    "date": "2026-11-28",
+    "mood": "melancholy",
+    "artist": "Codeine",
+    "album": "Frigid Stars"
+  },
+  {
+    "date": "2026-11-28",
+    "mood": "rain",
+    "artist": "Bowery Electric",
+    "album": "Beat"
+  },
+  {
+    "date": "2026-11-28",
+    "mood": "snow",
+    "artist": "Lovesliescrushing",
+    "album": "Bloweyelashwish"
+  },
+  {
+    "date": "2026-11-28",
+    "mood": "warm",
+    "artist": "김현철",
+    "album": "김현철 Vol. 1"
+  }
+]
