@@ -1,100 +1,99 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T16:27:22+09:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T10:57:40+09:00",
   "moods": [
     {
       "id": "banger",
-      "label": "🔥 신나는 뱅어"
+      "label": "Banger"
     },
     {
       "id": "melancholy",
-      "label": "🌙 우울할 때"
+      "label": "Melancholy"
     },
     {
       "id": "rain",
-      "label": "🌧 비 올 때"
+      "label": "Rainy Day"
     },
     {
       "id": "snow",
-      "label": "❄️ 눈 올 때"
+      "label": "Snow Day"
     },
     {
       "id": "warm",
-      "label": "☀️ 따뜻할 때"
+      "label": "Warm Day"
     }
   ],
   "picks": {
     "banger": {
       "mood": "banger",
-      "mood_label": "🔥 신나는 뱅어",
-      "artist": "Hella",
-      "album": "Hold Your Horse Is",
-      "year": 2002,
+      "mood_label": "Banger",
+      "artist": "Lightning Bolt",
+      "album": "Wonderful Rainbow",
+      "year": 2003,
       "genres": [
-        "Math Rock",
-        "Noise Rock"
+        "Noise Rock",
+        "Math Rock"
       ],
-      "reason": "기타와 드럼 두 명만으로 Machine Girl 같은 광기 어린 속도감을 내는 듀오예요. Tortoise의 정교함을 다 부숴버린 버전 같은 쾌감이 있어요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/53/81/d4538188-2df1-b3a1-2533-364b2a0219da/111685.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/hold-your-horse-is-deluxe-reissue/1881548856"
+      "reason": "Daydream Nation의 노이즈를 드럼과 베이스 둘만으로 극한까지 밀어붙인 듯한 앨범이에요. Machine Girl의 WLFGRL처럼 이성을 놓게 만드는 폭주가 있어요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/88/38/b98838fc-e2a7-c052-ed77-69594ace08e8/501_3000_300dpi.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/wonderful-rainbow/1462800875"
     },
     "melancholy": {
       "mood": "melancholy",
-      "mood_label": "🌙 우울할 때",
-      "artist": "Bedhead",
-      "album": "WhatFunLifeWas",
-      "year": 1994,
+      "mood_label": "Melancholy",
+      "artist": "Planning for Burial",
+      "album": "Below the House",
+      "year": 2014,
       "genres": [
         "Slowcore",
-        "Indie Rock"
+        "Drone",
+        "Blackgaze"
       ],
-      "reason": "기타 세 대가 천천히 쌓아 올리는 Slint식 긴장과 Sun Kil Moon 같은 낮은 목소리의 쓸쓸함이 공존해요. 슬로코어 명반 중 가장 덜 알려진 보석 같은 앨범이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/89/d3/5b89d330-b1b5-7668-61fb-9e5a6302f127/cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/whatfunlifewas/791777297"
+      "reason": "Have a Nice Life의 Deathconsciousness가 남긴 침울한 공기를 그대로 이어받은 듯한 원맨 프로젝트예요. Filosofem의 웅웅거리는 질감과 슬로코어가 만나요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/b2/32/21b232f9-3fb6-224e-6106-dacf1a1d4fe1/647603396422.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/below-the-house/1191984548"
     },
     "rain": {
       "mood": "rain",
-      "mood_label": "🌧 비 올 때",
-      "artist": "Hood",
-      "album": "Cold House",
-      "year": 2001,
+      "mood_label": "Rainy Day",
+      "artist": "Lamb",
+      "album": "Lamb",
+      "year": 1996,
       "genres": [
-        "Post-Rock",
-        "Glitch",
-        "Slowcore"
+        "Trip Hop",
+        "Drum and Bass"
       ],
-      "reason": "cLOUDDEAD가 참여한 축축한 영국식 포스트록으로, Radiohead의 'Kid A' 시기와 Portishead 사이 어딘가의 질감이에요. 창밖 빗소리와 글리치 비트가 자연스럽게 섞여요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/76/36/9c/mzi.dnzdlzto.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/cold-house/306620614"
+      "reason": "Portishead의 Dummy와 같은 시기 맨체스터에서 나온, 더 축축하고 불안한 트립합이에요. 빗소리 위로 깨지는 브레이크비트가 DJ Shadow 팬에게도 잘 맞아요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/93/df/de/93dfde57-502d-d02e-4220-bc11bc8b4f7e/00602517947788.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/us/album/lamb/1443817207"
     },
     "snow": {
       "mood": "snow",
-      "mood_label": "❄️ 눈 올 때",
-      "artist": "amiina",
-      "album": "Kurr",
-      "year": 2007,
+      "mood_label": "Snow Day",
+      "artist": "Hammock",
+      "album": "Raising Your Voice... Trying to Stop an Echo",
+      "year": 2006,
       "genres": [
-        "Chamber Music",
-        "Ambient Pop",
-        "Post-Rock"
+        "Ambient Post-Rock",
+        "Shoegaze"
       ],
-      "reason": "Sigur Rós의 현악을 맡던 멤버들이 만든 앨범이라 '( )'의 고요함을 한층 더 작고 투명하게 담았어요. 눈 내리는 창가에서 듣기 가장 완벽한 아이슬란드 음악이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/24/f6/97/24f697eb-fff2-33ea-728d-46ec4c32e20c/3614978999210.png/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/kurr/1587385795"
+      "reason": "Ágætis byrjun의 광활함과 Souvlaki의 기타 잔향을 하나로 녹인 듯한 앰비언트 포스트록이에요. 소복이 쌓이는 눈처럼 천천히 공간을 채워요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6a/01/35/6a01351c-ff15-de89-7a40-b6ad961d65a4/24165.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/raising-your-voice-trying-to-stop-an-echo-deluxe-edition/1577254456"
     },
     "warm": {
       "mood": "warm",
-      "mood_label": "☀️ 따뜻할 때",
-      "artist": "佐藤博",
-      "album": "Awakening",
-      "year": 1982,
+      "mood_label": "Warm Day",
+      "artist": "国分友里恵",
+      "album": "Relief 72 Hours",
+      "year": 1983,
       "genres": [
         "City Pop",
         "AOR"
       ],
-      "reason": "Lamp '恋人へ'의 세련된 화성과 Fishmans의 여유로움이 좋았다면 그 원류 같은 시티팝이에요. 리듬머신과 피아노가 맑은 날 오후 드라이브처럼 반짝여요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2b/bd/53/2bbd53de-9e1c-2b18-4280-462e3695ee29/886448401292.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/awakening-special-edition/1507070059"
+      "reason": "Lamp의 恋人へ에 담긴 산뜻한 일본 팝 감성의 원형 같은 시티팝 숨은 명반이에요. 햇살 아래 드라이브하듯 매끈한 그루브가 기분을 올려줘요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/07/b2/2907b2c6-7736-403e-a7db-7392a7f793aa/jacket_MHCL30150B00Z_550.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/relief-72-hours/1536777011"
     }
   }
 }

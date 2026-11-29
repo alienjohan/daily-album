@@ -58,5 +58,35 @@
     "mood": "warm",
     "artist": "佐藤博",
     "album": "Awakening"
+  },
+  {
+    "date": "2026-11-29",
+    "mood": "banger",
+    "artist": "Lightning Bolt",
+    "album": "Wonderful Rainbow"
+  },
+  {
+    "date": "2026-11-29",
+    "mood": "melancholy",
+    "artist": "Planning for Burial",
+    "album": "Below the House"
+  },
+  {
+    "date": "2026-11-29",
+    "mood": "rain",
+    "artist": "Lamb",
+    "album": "Lamb"
+  },
+  {
+    "date": "2026-11-29",
+    "mood": "snow",
+    "artist": "Hammock",
+    "album": "Raising Your Voice... Trying to Stop an Echo"
+  },
+  {
+    "date": "2026-11-29",
+    "mood": "warm",
+    "artist": "国分友里恵",
+    "album": "Relief 72 Hours"
   }
 ]
