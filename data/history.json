@@ -118,5 +118,23 @@
     "mood": "warm",
     "artist": "Marcos Valle",
     "album": "Previsão do Tempo"
+  },
+  {
+    "date": "2026-12-01",
+    "mood": "rain",
+    "artist": "Duke Pearson",
+    "album": "Wahoo!"
+  },
+  {
+    "date": "2026-12-01",
+    "mood": "snow",
+    "artist": "Seefeel",
+    "album": "Quique"
+  },
+  {
+    "date": "2026-12-01",
+    "mood": "warm",
+    "artist": "빛과 소금",
+    "album": "빛과 소금 Vol. 1"
   }
 ]

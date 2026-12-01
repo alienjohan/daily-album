@@ -1,15 +1,7 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T11:36:39+09:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T18:50:37+09:00",
   "moods": [
-    {
-      "id": "banger",
-      "label": "Banger"
-    },
-    {
-      "id": "melancholy",
-      "label": "Melancholy"
-    },
     {
       "id": "rain",
       "label": "Rainy Day"
@@ -24,80 +16,49 @@
     }
   ],
   "picks": {
-    "banger": {
-      "mood": "banger",
-      "mood_label": "Banger",
-      "artist": "Melt-Banana",
-      "album": "Cell-Scape",
-      "year": 2003,
-      "genres": [
-        "Noise Rock",
-        "Mathcore",
-        "Noisecore"
-      ],
-      "reason": "일본 노이즈록 중에서도 가장 빠르고 귀여운 광기를 들려주는 앨범이에요. Machine Girl의 디지털 혼돈을 기타로 옮긴 듯한 에너지라 좋아하실 거예요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/e4/ee/e9e4ee4e-b21f-ae72-39ce-7211b96afd02/s05.uxyzjcwj.tif/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/cell-scape/22871451"
-    },
-    "melancholy": {
-      "mood": "melancholy",
-      "mood_label": "Melancholy",
-      "artist": "Giles Corey",
-      "album": "Giles Corey",
-      "year": 2011,
-      "genres": [
-        "Slowcore",
-        "Gothic Folk",
-        "Lo-Fi"
-      ],
-      "reason": "Have a Nice Life의 Dan Barrett가 만든 솔로 프로젝트로, Deathconsciousness의 절망을 어쿠스틱하고 더 사적으로 풀어냈어요. 밤에 혼자 깊이 가라앉고 싶을 때 가장 정직한 앨범이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/2f/a9/632fa997-8f3b-dac1-2904-5405c587c84d/dj.qeirxkuu.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/giles-corey/1042796969"
-    },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Spangle call Lilli line",
-      "album": "Nanae",
-      "year": 2002,
+      "artist": "Duke Pearson",
+      "album": "Wahoo!",
+      "year": 1964,
       "genres": [
-        "Post-Rock",
-        "Dream Pop",
-        "Japanese Indie Rock"
+        "Hard Bop",
+        "Post-Bop"
       ],
-      "reason": "Tortoise식 포스트록 그루브에 나른한 일본어 보컬을 얹은 축축하고 투명한 앨범이에요. Lamp나 Fishmans처럼 공기감이 좋은 일본 인디를 좋아하신다면 비 오는 날 딱이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/8d/9d/6c/8d9d6cef-1b9c-87cd-f5f6-f1f559e67a36/dj.dameqoqu.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/nanae/513691009"
+      "reason": "Wayne Shorter 《Speak No Evil》과 Herbie Hancock 《Maiden Voyage》 사이의 서늘한 블루노트 무드를 좋아한다면 놓치기 아까운 앨범이에요. 차분하고 어두운 색채가 비 오는 창가와 잘 어울려요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/e9/a1/e7e9a1a5-6065-ade1-3a22-377b4abdfd01/00602547869081.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/wahoo/1442880775"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "múm",
-      "album": "Yesterday Was Dramatic – Today Is OK",
-      "year": 2000,
+      "artist": "Seefeel",
+      "album": "Quique",
+      "year": 1993,
       "genres": [
-        "Folktronica",
-        "IDM",
-        "Ambient Pop"
+        "Ambient Pop",
+        "Shoegaze",
+        "IDM"
       ],
-      "reason": "아이슬란드의 차가운 공기를 글리치와 토이 사운드로 담은 múm의 데뷔작이에요. Ágætis byrjun과 같은 해에 나온 앨범이라 Sigur Rós를 좋아하시면 자연스럽게 이어질 거예요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/3e/8b/663e8ba3-2585-cdd4-63d2-f3d26bfa5c77/880918805832.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/yesterday-was-dramatic-today-is-ok-20th-anniversary/1474970695"
+      "reason": "Slowdive 《Souvlaki》의 몽롱한 기타를 앰비언트 전자음으로 얼려버린 듯한 앨범이에요. 눈 내리는 고요한 풍경과 완벽하게 겹쳐져요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/6a/41/366a4102-a143-4206-9373-56ebef166482/644918819462.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/us/album/quique-redux-edition/1475817544"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "Marcos Valle",
-      "album": "Previsão do Tempo",
-      "year": 1973,
+      "artist": "빛과 소금",
+      "album": "빛과 소금 Vol. 1",
+      "year": 1990,
       "genres": [
-        "MPB",
-        "Bossa Nova",
-        "Jazz-Funk"
+        "City Pop",
+        "Korean Pop Rock",
+        "AOR"
       ],
-      "reason": "Azymuth 멤버들이 참여한 펜더 로즈 사운드가 햇살처럼 따뜻한 브라질 명반이에요. Steve Lacy나 Frank Ocean의 부드러운 그루브를 좋아하시면 기원을 찾는 기분일 거예요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/4c/9d/5b4c9d0c-1842-b4fd-5263-e48238f9ad0f/19UMGIM47100.rgb.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/previs%C3%A3o-do-tempo/1593468206"
+      "reason": "전람회 《Exhibition》 같은 90년대 가요 감성을 좋아한다면 그 바로 앞 세대의 세련된 시티팝 명반이에요. 햇살 좋은 날 창문 열고 듣기 좋은 포근한 퓨전 사운드예요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/71/64/e6716460-1ef8-f2f1-fa8e-14bfa10ab7f1/cover_KM0021182_1.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/%EB%B9%9B%EA%B3%BC-%EC%86%8C%EA%B8%88-vol-1/1804597212"
     }
   }
 }
