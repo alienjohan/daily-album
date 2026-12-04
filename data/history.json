@@ -136,5 +136,35 @@
     "mood": "warm",
     "artist": "빛과 소금",
     "album": "빛과 소금 Vol. 1"
+  },
+  {
+    "date": "2026-12-04",
+    "mood": "banger",
+    "artist": "Brainiac",
+    "album": "Hissing Prigs in Static Couture"
+  },
+  {
+    "date": "2026-12-04",
+    "mood": "melancholy",
+    "artist": "Duster",
+    "album": "Stratosphere"
+  },
+  {
+    "date": "2026-12-04",
+    "mood": "rain",
+    "artist": "Bark Psychosis",
+    "album": "Hex"
+  },
+  {
+    "date": "2026-12-04",
+    "mood": "snow",
+    "artist": "Pale Saints",
+    "album": "The Comforts of Madness"
+  },
+  {
+    "date": "2026-12-04",
+    "mood": "warm",
+    "artist": "The Free Design",
+    "album": "Kites Are Fun"
   }
 ]

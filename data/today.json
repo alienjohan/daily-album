@@ -1,7 +1,15 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T18:50:37+09:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T19:38:23+09:00",
   "moods": [
+    {
+      "id": "banger",
+      "label": "Banger"
+    },
+    {
+      "id": "melancholy",
+      "label": "Melancholy"
+    },
     {
       "id": "rain",
       "label": "Rainy Day"
@@ -16,49 +24,79 @@
     }
   ],
   "picks": {
+    "banger": {
+      "mood": "banger",
+      "mood_label": "Banger",
+      "artist": "Brainiac",
+      "album": "Hissing Prigs in Static Couture",
+      "year": 1996,
+      "genres": [
+        "Noise Rock",
+        "Post-Hardcore",
+        "Dance-Punk"
+      ],
+      "reason": "신스 노이즈와 발작적인 보컬이 Death Grips 『The Money Store』의 광기를 90년대 기타 록으로 옮겨 놓은 느낌이에요. Geese 『Getting Killed』의 삐딱한 에너지가 좋았다면 볼륨을 끝까지 올려서 들어 보세요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/41/a8/1941a89d-0ae1-5bb3-59dd-7b3034ddb705/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/hissing-prigs-in-static-couture/1120320647"
+    },
+    "melancholy": {
+      "mood": "melancholy",
+      "mood_label": "Melancholy",
+      "artist": "Duster",
+      "album": "Stratosphere",
+      "year": 1998,
+      "genres": [
+        "Slowcore",
+        "Space Rock",
+        "Lo-Fi Indie Rock"
+      ],
+      "reason": "Have a Nice Life 『Deathconsciousness』의 로파이한 공허함과 슬로코어의 느린 호흡이 만나는 앨범이에요. 밤에 조용히 가라앉기에 이만한 질감이 없어요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/87/0c/4e870c4a-f447-2c91-5b7a-53eabb2eb9a1/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/stratosphere/1388806946"
+    },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Duke Pearson",
-      "album": "Wahoo!",
-      "year": 1964,
+      "artist": "Bark Psychosis",
+      "album": "Hex",
+      "year": 1994,
       "genres": [
-        "Hard Bop",
-        "Post-Bop"
+        "Post-Rock",
+        "Art Rock",
+        "Ambient Pop"
       ],
-      "reason": "Wayne Shorter 《Speak No Evil》과 Herbie Hancock 《Maiden Voyage》 사이의 서늘한 블루노트 무드를 좋아한다면 놓치기 아까운 앨범이에요. 차분하고 어두운 색채가 비 오는 창가와 잘 어울려요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/e9/a1/e7e9a1a5-6065-ade1-3a22-377b4abdfd01/00602547869081.rgb.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/wahoo/1442880775"
+      "reason": "'포스트록'이라는 말이 처음 붙은 앨범으로, Talk Talk와 Tortoise 『TNT』 사이 어딘가의 축축한 재즈 질감이 비 오는 날에 완벽해요. Portishead 『Dummy』의 습한 공기를 좋아한다면 특히 추천해요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/63/ea/cd63ea51-e1f3-04ae-4c9b-87807d92ee55/05099923723559.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/hex/714204335"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "Seefeel",
-      "album": "Quique",
-      "year": 1993,
+      "artist": "Pale Saints",
+      "album": "The Comforts of Madness",
+      "year": 1990,
       "genres": [
-        "Ambient Pop",
-        "Shoegaze",
-        "IDM"
+        "Dream Pop",
+        "Shoegaze"
       ],
-      "reason": "Slowdive 《Souvlaki》의 몽롱한 기타를 앰비언트 전자음으로 얼려버린 듯한 앨범이에요. 눈 내리는 고요한 풍경과 완벽하게 겹쳐져요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/6a/41/366a4102-a143-4206-9373-56ebef166482/644918819462.png/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/us/album/quique-redux-edition/1475817544"
+      "reason": "Slowdive 『Souvlaki』와 같은 시절 4AD의 차갑고 투명한 슈게이즈예요. 눈 내리는 날 창밖을 보며 듣기 좋은 반짝이는 기타 톤이 일품입니다.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fd/bf/ce/fdbfcefc-1a91-5c64-db82-75370471613c/652637000283.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/the-comforts-of-madness/205874233"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "빛과 소금",
-      "album": "빛과 소금 Vol. 1",
-      "year": 1990,
+      "artist": "The Free Design",
+      "album": "Kites Are Fun",
+      "year": 1967,
       "genres": [
-        "City Pop",
-        "Korean Pop Rock",
-        "AOR"
+        "Sunshine Pop",
+        "Baroque Pop",
+        "Vocal Jazz"
       ],
-      "reason": "전람회 《Exhibition》 같은 90년대 가요 감성을 좋아한다면 그 바로 앞 세대의 세련된 시티팝 명반이에요. 햇살 좋은 날 창문 열고 듣기 좋은 포근한 퓨전 사운드예요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/71/64/e6716460-1ef8-f2f1-fa8e-14bfa10ab7f1/cover_KM0021182_1.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/%EB%B9%9B%EA%B3%BC-%EC%86%8C%EA%B8%88-vol-1/1804597212"
+      "reason": "Air 『Moon Safari』와 Lamp가 영향을 받은 선샤인 팝 숨은 명반이에요. 포근한 화음과 재즈 코드가 따뜻한 날 산책에 딱입니다.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/68/42/ba6842a0-1f4a-2171-86e9-a2123b1bc6be/33.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/kites-are-fun/1790494791"
     }
   }
 }
