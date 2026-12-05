@@ -166,5 +166,29 @@
     "mood": "warm",
     "artist": "The Free Design",
     "album": "Kites Are Fun"
+  },
+  {
+    "date": "2026-12-05",
+    "mood": "melancholy",
+    "artist": "Acetone",
+    "album": "Acetone"
+  },
+  {
+    "date": "2026-12-05",
+    "mood": "rain",
+    "artist": "Mandalay",
+    "album": "Empathy"
+  },
+  {
+    "date": "2026-12-05",
+    "mood": "snow",
+    "artist": "Windy & Carl",
+    "album": "Depths"
+  },
+  {
+    "date": "2026-12-05",
+    "mood": "warm",
+    "artist": "Terry Callier",
+    "album": "What Color Is Love"
   }
 ]
