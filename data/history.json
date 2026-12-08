@@ -190,5 +190,29 @@
     "mood": "warm",
     "artist": "Terry Callier",
     "album": "What Color Is Love"
+  },
+  {
+    "date": "2026-12-08",
+    "mood": "melancholy",
+    "artist": "허클베리핀",
+    "album": "올랭피오의 별"
+  },
+  {
+    "date": "2026-12-08",
+    "mood": "rain",
+    "artist": "Movietone",
+    "album": "The Blossom Filled Streets"
+  },
+  {
+    "date": "2026-12-08",
+    "mood": "snow",
+    "artist": "Jónsi & Alex",
+    "album": "Riceboy Sleeps"
+  },
+  {
+    "date": "2026-12-08",
+    "mood": "warm",
+    "artist": "Lô Borges",
+    "album": "Lô Borges"
   }
 ]

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T11:51:39+09:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:03:21+09:00",
   "moods": [
     {
       "id": "melancholy",
@@ -23,60 +23,60 @@
     "melancholy": {
       "mood": "melancholy",
       "mood_label": "Melancholy",
-      "artist": "Acetone",
-      "album": "Acetone",
-      "year": 1997,
+      "artist": "허클베리핀",
+      "album": "올랭피오의 별",
+      "year": 2004,
       "genres": [
-        "Slowcore",
-        "Dream Pop"
+        "Korean Indie Rock",
+        "Art Rock"
       ],
-      "reason": "Slowdive의 나른함과 Spiderland 이후 슬로코어의 텅 빈 공간감 사이 어딘가에 있는 LA 트리오예요. 느리게 끌리는 기타 톤이 밤공기처럼 무겁게 깔려요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d02/h10/s05.sgvtbofv.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/acetone/68290839"
+      "reason": "언니네 이발관의 가장 보통의 존재와 함께 한국 인디 록의 쓸쓸한 정점으로 꼽히는 앨범이에요. 이장혁 Vol. 1처럼 어둡고 내성적인 가사가 밤 공기와 잘 어울려요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/12/cf/e1/12cfe1aa-cd1e-84dc-0f82-72e9d0a0e346/190560012657.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/%EC%98%AC%EB%9E%AD%ED%94%BC%EC%98%A4%EC%9D%98-%EB%B3%84/1522648741"
     },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Mandalay",
-      "album": "Empathy",
-      "year": 1998,
+      "artist": "Movietone",
+      "album": "The Blossom Filled Streets",
+      "year": 2000,
       "genres": [
-        "Trip Hop",
-        "Downtempo"
+        "Slowcore",
+        "Post-Rock",
+        "Chamber Folk"
       ],
-      "reason": "Portishead의 Dummy처럼 축축한 비트 위에 차분한 여성 보컬이 흐르는, 덜 알려진 영국 트립합이에요. 창밖 빗소리와 자연스럽게 섞이는 질감이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/d5/f4/68d5f439-9e62-9d22-8caa-43301b247722/05033197012926.rgb.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/us/album/empathy/1443162704"
+      "reason": "Tortoise의 TNT처럼 재즈와 포스트록이 섞인 질감에, 실제 빗소리와 바닷소리까지 담긴 브리스톨의 숨은 명반이에요. 창밖에 비가 내리는 날 이보다 더 잘 어울리는 앨범은 드물어요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/24/62/ed/dj.wwwihwce.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/the-blossom-filled-streets/80954294"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "Windy & Carl",
-      "album": "Depths",
-      "year": 1998,
+      "artist": "Jónsi & Alex",
+      "album": "Riceboy Sleeps",
+      "year": 2009,
       "genres": [
         "Ambient",
-        "Drone",
-        "Dream Pop"
+        "Modern Classical"
       ],
-      "reason": "Loveless의 기타 텍스처를 앰비언트로 느리게 늘려 놓은 듯한 디트로이트 듀오의 대표작이에요. 눈이 소리를 다 덮어버린 듯한 고요함이 오래 이어져요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/3b/e1/88/dj.anqwbkqd.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/depths/40884264"
+      "reason": "Sigur Rós의 ( )에서 노래를 걷어내고 현악과 공기만 남긴 듯한 앨범이에요. 눈이 소리 없이 쌓이는 창밖을 바라보며 듣기에 완벽해요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/97/be/ca97be61-0fb7-8251-60a5-d3e4ba3c4d3a/190296919725.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/us/album/riceboy-sleeps/1447488715"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "Terry Callier",
-      "album": "What Color Is Love",
+      "artist": "Lô Borges",
+      "album": "Lô Borges",
       "year": 1972,
       "genres": [
-        "Soul",
-        "Jazz-Folk",
-        "Chamber Soul"
+        "MPB",
+        "Psychedelic Pop",
+        "Sunshine Pop"
       ],
-      "reason": "Wayne Shorter나 Herbie Hancock의 재즈 감성과 Frank Ocean의 부드러운 소울을 잇는 숨은 명반이에요. 포크와 재즈가 섞인 따뜻한 편곡이 햇볕처럼 감싸줘요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/28/ce/ee/28ceee33-d2d4-e42a-9bda-c73ff634977b/00602438051021.rgb.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/what-color-is-love/1442945605"
+      "reason": "Clube da Esquina의 젊은 천재가 남긴 '운동화 앨범'으로, 햇살 아래 반짝이는 기타와 멜로디가 가득해요. Steve Lacy의 Oh Yeah?처럼 가볍고 자유로운 온기가 매력이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/23/93/6f/23936f42-f4de-aa2e-447f-405a026a477b/00724354183454.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/l%C3%B4-borges/713763943"
     }
   }
 }
