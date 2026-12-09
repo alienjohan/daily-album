@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T16:03:21+09:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T14:28:25+09:00",
   "moods": [
     {
       "id": "melancholy",
@@ -23,60 +23,60 @@
     "melancholy": {
       "mood": "melancholy",
       "mood_label": "Melancholy",
-      "artist": "허클베리핀",
-      "album": "올랭피오의 별",
-      "year": 2004,
+      "artist": "Red House Painters",
+      "album": "Down Colorful Hill",
+      "year": 1992,
       "genres": [
-        "Korean Indie Rock",
-        "Art Rock"
+        "Slowcore",
+        "Sadcore"
       ],
-      "reason": "언니네 이발관의 가장 보통의 존재와 함께 한국 인디 록의 쓸쓸한 정점으로 꼽히는 앨범이에요. 이장혁 Vol. 1처럼 어둡고 내성적인 가사가 밤 공기와 잘 어울려요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/12/cf/e1/12cfe1aa-cd1e-84dc-0f82-72e9d0a0e346/190560012657.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/%EC%98%AC%EB%9E%AD%ED%94%BC%EC%98%A4%EC%9D%98-%EB%B3%84/1522648741"
+      "reason": "Sun Kil Moon의 April을 사랑한다면 마크 코즐렉의 가장 어둡고 느린 시작점을 꼭 들어봐야 해요. 길고 무거운 여섯 곡이 밤을 깊게 가라앉혀 줘요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f9/eb/72/f9eb727f-0bfe-e025-6b09-7bcd770f090d/652637201468.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/down-colorful-hill/1450124696"
     },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Movietone",
-      "album": "The Blossom Filled Streets",
-      "year": 2000,
+      "artist": "Bobby Hutcherson",
+      "album": "Happenings",
+      "year": 1966,
       "genres": [
-        "Slowcore",
-        "Post-Rock",
-        "Chamber Folk"
+        "Post-Bop",
+        "Modal Jazz"
       ],
-      "reason": "Tortoise의 TNT처럼 재즈와 포스트록이 섞인 질감에, 실제 빗소리와 바닷소리까지 담긴 브리스톨의 숨은 명반이에요. 창밖에 비가 내리는 날 이보다 더 잘 어울리는 앨범은 드물어요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/24/62/ed/dj.wwwihwce.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/the-blossom-filled-streets/80954294"
+      "reason": "Herbie Hancock이 피아노로 참여하고 Maiden Voyage를 비브라폰으로 다시 연주한 앨범이라 연결고리가 확실해요. 차가운 비브라폰 음색이 빗소리와 완벽하게 섞여요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c8/fa/9a/c8fa9afc-1fd2-c8e8-87e9-60ba3b77ef31/13UMGIM57529.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/happenings/1443225700"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "Jónsi & Alex",
-      "album": "Riceboy Sleeps",
-      "year": 2009,
+      "artist": "Parannoul",
+      "album": "After the Magic",
+      "year": 2023,
       "genres": [
-        "Ambient",
-        "Modern Classical"
+        "Shoegaze",
+        "Korean Indie Rock",
+        "Emo"
       ],
-      "reason": "Sigur Rós의 ( )에서 노래를 걷어내고 현악과 공기만 남긴 듯한 앨범이에요. 눈이 소리 없이 쌓이는 창밖을 바라보며 듣기에 완벽해요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/97/be/ca97be61-0fb7-8251-60a5-d3e4ba3c4d3a/190296919725.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/us/album/riceboy-sleeps/1447488715"
+      "reason": "Asian Glow와 함께 한국 인터넷 슈게이즈를 대표하는 파란노을의 가장 정제된 앨범이에요. Souvlaki처럼 차갑고 흐릿한 벽 속에 벅찬 아름다움이 숨어 있어요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/15/99/731599cc-482d-da3c-35c6-9001191c1e2d/8809900756305.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/after-the-magic/1668278693"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "Lô Borges",
-      "album": "Lô Borges",
-      "year": 1972,
+      "artist": "SUGAR BABE",
+      "album": "SONGS",
+      "year": 1975,
       "genres": [
-        "MPB",
-        "Psychedelic Pop",
-        "Sunshine Pop"
+        "City Pop",
+        "Sunshine Pop",
+        "Soft Rock"
       ],
-      "reason": "Clube da Esquina의 젊은 천재가 남긴 '운동화 앨범'으로, 햇살 아래 반짝이는 기타와 멜로디가 가득해요. Steve Lacy의 Oh Yeah?처럼 가볍고 자유로운 온기가 매력이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/23/93/6f/23936f42-f4de-aa2e-447f-405a026a477b/00724354183454.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/l%C3%B4-borges/713763943"
+      "reason": "야마시타 타츠로와 오누키 타에코가 함께한 시티팝의 출발점으로, Lamp의 恋人へ가 물려받은 따뜻한 화성의 원류예요. 햇살 좋은 오후에 이보다 포근한 앨범은 드물어요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/f0/a6/70f0a6a5-cd71-9da2-174b-41927d331cdd/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/songs/1526437437"
     }
   }
 }
