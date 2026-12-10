@@ -1,11 +1,7 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T14:28:25+09:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:21:46+09:00",
   "moods": [
-    {
-      "id": "melancholy",
-      "label": "Melancholy"
-    },
     {
       "id": "rain",
       "label": "Rainy Day"
@@ -13,70 +9,38 @@
     {
       "id": "snow",
       "label": "Snow Day"
-    },
-    {
-      "id": "warm",
-      "label": "Warm Day"
     }
   ],
   "picks": {
-    "melancholy": {
-      "mood": "melancholy",
-      "mood_label": "Melancholy",
-      "artist": "Red House Painters",
-      "album": "Down Colorful Hill",
-      "year": 1992,
-      "genres": [
-        "Slowcore",
-        "Sadcore"
-      ],
-      "reason": "Sun Kil Moon의 April을 사랑한다면 마크 코즐렉의 가장 어둡고 느린 시작점을 꼭 들어봐야 해요. 길고 무거운 여섯 곡이 밤을 깊게 가라앉혀 줘요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f9/eb/72/f9eb727f-0bfe-e025-6b09-7bcd770f090d/652637201468.png/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/down-colorful-hill/1450124696"
-    },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Bobby Hutcherson",
-      "album": "Happenings",
-      "year": 1966,
+      "artist": "루시드폴",
+      "album": "Lucid Fall",
+      "year": 2001,
       "genres": [
-        "Post-Bop",
-        "Modal Jazz"
+        "Indie Folk",
+        "Chamber Folk",
+        "Korean Indie"
       ],
-      "reason": "Herbie Hancock이 피아노로 참여하고 Maiden Voyage를 비브라폰으로 다시 연주한 앨범이라 연결고리가 확실해요. 차가운 비브라폰 음색이 빗소리와 완벽하게 섞여요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c8/fa/9a/c8fa9afc-1fd2-c8e8-87e9-60ba3b77ef31/13UMGIM57529.rgb.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/happenings/1443225700"
+      "reason": "가장 보통의 존재와 전람회를 좋아한다면 이 담백한 데뷔작의 따스한 우울함에 빠질 거예요. 비 오는 오후에 조용히 틀어두기 좋은 앨범이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/2d/e8/bf2de803-4ff5-51c6-6a41-fc8f8084bb9f/cover_KM0020744_1.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/lucid-fall/1784873290"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "Parannoul",
-      "album": "After the Magic",
-      "year": 2023,
+      "artist": "Tokyo Shoegazer",
+      "album": "Crystallize",
+      "year": 2011,
       "genres": [
         "Shoegaze",
-        "Korean Indie Rock",
-        "Emo"
+        "Dream Pop",
+        "Japanese Indie Rock"
       ],
-      "reason": "Asian Glow와 함께 한국 인터넷 슈게이즈를 대표하는 파란노을의 가장 정제된 앨범이에요. Souvlaki처럼 차갑고 흐릿한 벽 속에 벅찬 아름다움이 숨어 있어요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/15/99/731599cc-482d-da3c-35c6-9001191c1e2d/8809900756305.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/after-the-magic/1668278693"
-    },
-    "warm": {
-      "mood": "warm",
-      "mood_label": "Warm Day",
-      "artist": "SUGAR BABE",
-      "album": "SONGS",
-      "year": 1975,
-      "genres": [
-        "City Pop",
-        "Sunshine Pop",
-        "Soft Rock"
-      ],
-      "reason": "야마시타 타츠로와 오누키 타에코가 함께한 시티팝의 출발점으로, Lamp의 恋人へ가 물려받은 따뜻한 화성의 원류예요. 햇살 좋은 오후에 이보다 포근한 앨범은 드물어요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/f0/a6/70f0a6a5-cd71-9da2-174b-41927d331cdd/cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/songs/1526437437"
+      "reason": "Souvlaki와 Loveless의 결을 그대로 이어받은 일본 슈게이즈 숨은 명반이에요. 눈발처럼 흩날리는 기타 벽이 차갑고도 아름다워요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/f2/c1/f2f2c148-c713-b128-7b9d-fffd466757f0/4526180630418_HHCD-013D_JK.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/crystallize-remastered/1647304341"
     }
   }
 }

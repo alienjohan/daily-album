@@ -238,5 +238,17 @@
     "mood": "warm",
     "artist": "SUGAR BABE",
     "album": "SONGS"
+  },
+  {
+    "date": "2026-12-10",
+    "mood": "rain",
+    "artist": "루시드폴",
+    "album": "Lucid Fall"
+  },
+  {
+    "date": "2026-12-10",
+    "mood": "snow",
+    "artist": "Tokyo Shoegazer",
+    "album": "Crystallize"
   }
 ]
