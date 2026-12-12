@@ -1,7 +1,15 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T18:21:46+09:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T19:58:05+09:00",
   "moods": [
+    {
+      "id": "banger",
+      "label": "Banger"
+    },
+    {
+      "id": "melancholy",
+      "label": "Melancholy"
+    },
     {
       "id": "rain",
       "label": "Rainy Day"
@@ -9,38 +17,84 @@
     {
       "id": "snow",
       "label": "Snow Day"
+    },
+    {
+      "id": "warm",
+      "label": "Warm Day"
     }
   ],
   "picks": {
+    "banger": {
+      "mood": "banger",
+      "mood_label": "Banger",
+      "artist": "Drinking Boys and Girls Choir",
+      "album": "Keep Drinking",
+      "year": 2018,
+      "genres": [
+        "Skate Punk",
+        "Pop Punk",
+        "Korean Indie Rock"
+      ],
+      "reason": "대구 출신 3인조가 30분 안에 몰아치는 한국 인디 펑크예요. Wire의 Pink Flag처럼 짧고 굵게 볼륨을 올리게 만들어요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/d8/83/c2d8839b-a51f-ae1e-e7a2-0c5891c8fbfc/660042181855.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/keep-drinking-single/1452845482"
+    },
+    "melancholy": {
+      "mood": "melancholy",
+      "mood_label": "Melancholy",
+      "artist": "Songs: Ohia",
+      "album": "The Lioness",
+      "year": 2000,
+      "genres": [
+        "Slowcore",
+        "Alt-Country"
+      ],
+      "reason": "Jason Molina가 Arab Strap 멤버들과 글래스고에서 녹음한 고독한 슬로코어예요. Damien Rice의 O보다 훨씬 어둡고 날것인 밤의 앨범이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/d4/f0/4d/d4f04d62-d5dc-450d-42df-deff6152f00d/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/the-lioness/454831852"
+    },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "루시드폴",
-      "album": "Lucid Fall",
-      "year": 2001,
+      "artist": "Sugar Plant",
+      "album": "After After Hours",
+      "year": 1998,
       "genres": [
-        "Indie Folk",
-        "Chamber Folk",
-        "Korean Indie"
+        "Dream Pop",
+        "Slowcore",
+        "Japanese Indie Rock"
       ],
-      "reason": "가장 보통의 존재와 전람회를 좋아한다면 이 담백한 데뷔작의 따스한 우울함에 빠질 거예요. 비 오는 오후에 조용히 틀어두기 좋은 앨범이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/2d/e8/bf2de803-4ff5-51c6-6a41-fc8f8084bb9f/cover_KM0020744_1.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/lucid-fall/1784873290"
+      "reason": "Fishmans의 空中キャンプ처럼 느슨하게 번지는 도쿄 드림팝이에요. Yo La Tengo의 고요한 순간을 빗소리에 녹인 듯한 앨범이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/1b/b5/bc1bb519-534c-a7a0-0fd4-e511c7ca0120/mzi.jesbypib.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/after-after-hours/304322657"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "Tokyo Shoegazer",
-      "album": "Crystallize",
-      "year": 2011,
+      "artist": "이상은",
+      "album": "공무도하가",
+      "year": 1995,
       "genres": [
-        "Shoegaze",
-        "Dream Pop",
-        "Japanese Indie Rock"
+        "Art Pop",
+        "Ambient Pop"
       ],
-      "reason": "Souvlaki와 Loveless의 결을 그대로 이어받은 일본 슈게이즈 숨은 명반이에요. 눈발처럼 흩날리는 기타 벽이 차갑고도 아름다워요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/f2/c1/f2f2c148-c713-b128-7b9d-fffd466757f0/4526180630418_HHCD-013D_JK.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/crystallize-remastered/1647304341"
+      "reason": "90년대 한국 가요 중 가장 신비롭고 고요한 앨범으로, Lily Chou-Chou의 呼吸 같은 몽환을 우리말로 들을 수 있어요. 눈 내리는 날 창가에서 들으면 시간이 멈춘 듯해요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bc/77/91/bc779143-9514-48e0-7559-e4f94f1d946c/886444795159.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/%EA%B3%B5%EB%AC%B4%EB%8F%84%ED%95%98%EA%B0%80/1493950641"
+    },
+    "warm": {
+      "mood": "warm",
+      "mood_label": "Warm Day",
+      "artist": "Leon Ware",
+      "album": "Musical Massage",
+      "year": 1976,
+      "genres": [
+        "Soul",
+        "Quiet Storm"
+      ],
+      "reason": "Marvin Gaye의 I Want You를 만든 장본인이 직접 부른 부드러운 소울 숨은 명반이에요. Steve Lacy와 Daniel Caesar를 좋아한다면 이 따뜻한 그루브에 바로 녹아들 거예요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/2f/19/202f1920-131e-8d65-4f49-0b6a655e53f0/00044001899928.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/musical-massage-expanded-edition/1443997230"
     }
   }
 }

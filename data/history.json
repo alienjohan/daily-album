@@ -250,5 +250,35 @@
     "mood": "snow",
     "artist": "Tokyo Shoegazer",
     "album": "Crystallize"
+  },
+  {
+    "date": "2026-12-12",
+    "mood": "banger",
+    "artist": "Drinking Boys and Girls Choir",
+    "album": "Keep Drinking"
+  },
+  {
+    "date": "2026-12-12",
+    "mood": "melancholy",
+    "artist": "Songs: Ohia",
+    "album": "The Lioness"
+  },
+  {
+    "date": "2026-12-12",
+    "mood": "rain",
+    "artist": "Sugar Plant",
+    "album": "After After Hours"
+  },
+  {
+    "date": "2026-12-12",
+    "mood": "snow",
+    "artist": "이상은",
+    "album": "공무도하가"
+  },
+  {
+    "date": "2026-12-12",
+    "mood": "warm",
+    "artist": "Leon Ware",
+    "album": "Musical Massage"
   }
 ]
