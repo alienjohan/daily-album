@@ -280,5 +280,29 @@
     "mood": "warm",
     "artist": "Leon Ware",
     "album": "Musical Massage"
+  },
+  {
+    "date": "2026-12-13",
+    "mood": "banger",
+    "artist": "Paris Texas",
+    "album": "Boy Anonymous"
+  },
+  {
+    "date": "2026-12-13",
+    "mood": "rain",
+    "artist": "Bohren & der Club of Gore",
+    "album": "Sunset Mission"
+  },
+  {
+    "date": "2026-12-13",
+    "mood": "snow",
+    "artist": "Ulrich Schnauss",
+    "album": "A Strangely Isolated Place"
+  },
+  {
+    "date": "2026-12-13",
+    "mood": "warm",
+    "artist": "Joyce",
+    "album": "Feminina"
   }
 ]

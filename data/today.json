@@ -1,14 +1,10 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T19:58:05+09:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T18:03:27+09:00",
   "moods": [
     {
       "id": "banger",
       "label": "Banger"
-    },
-    {
-      "id": "melancholy",
-      "label": "Melancholy"
     },
     {
       "id": "rain",
@@ -27,74 +23,60 @@
     "banger": {
       "mood": "banger",
       "mood_label": "Banger",
-      "artist": "Drinking Boys and Girls Choir",
-      "album": "Keep Drinking",
-      "year": 2018,
+      "artist": "Paris Texas",
+      "album": "Boy Anonymous",
+      "year": 2021,
       "genres": [
-        "Skate Punk",
-        "Pop Punk",
-        "Korean Indie Rock"
+        "Experimental Hip Hop",
+        "Rap Rock"
       ],
-      "reason": "대구 출신 3인조가 30분 안에 몰아치는 한국 인디 펑크예요. Wire의 Pink Flag처럼 짧고 굵게 볼륨을 올리게 만들어요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/d8/83/c2d8839b-a51f-ae1e-e7a2-0c5891c8fbfc/660042181855.png/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/keep-drinking-single/1452845482"
-    },
-    "melancholy": {
-      "mood": "melancholy",
-      "mood_label": "Melancholy",
-      "artist": "Songs: Ohia",
-      "album": "The Lioness",
-      "year": 2000,
-      "genres": [
-        "Slowcore",
-        "Alt-Country"
-      ],
-      "reason": "Jason Molina가 Arab Strap 멤버들과 글래스고에서 녹음한 고독한 슬로코어예요. Damien Rice의 O보다 훨씬 어둡고 날것인 밤의 앨범이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/d4/f0/4d/d4f04d62-d5dc-450d-42df-deff6152f00d/cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/the-lioness/454831852"
+      "reason": "펑크 기타와 랩이 뒤엉킨 짧고 굵은 EP로, Death Grips와 Geese 사이 어딘가의 날것 같은 에너지가 있어요. JPEGMAFIA의 I LAY DOWN MY LIFE FOR YOU처럼 록과 힙합을 오가는 쾌감을 줘요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/0f/7e/ee0f7e25-bae3-5fda-836e-e0c391868d4f/198391666179.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/boy-anonymous/1738110824"
     },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Sugar Plant",
-      "album": "After After Hours",
-      "year": 1998,
+      "artist": "Bohren & der Club of Gore",
+      "album": "Sunset Mission",
+      "year": 2000,
       "genres": [
-        "Dream Pop",
-        "Slowcore",
-        "Japanese Indie Rock"
+        "Dark Jazz",
+        "Ambient"
       ],
-      "reason": "Fishmans의 空中キャンプ처럼 느슨하게 번지는 도쿄 드림팝이에요. Yo La Tengo의 고요한 순간을 빗소리에 녹인 듯한 앨범이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/1b/b5/bc1bb519-534c-a7a0-0fd4-e511c7ca0120/mzi.jesbypib.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/after-after-hours/304322657"
+      "reason": "Speak No Evil의 어두운 재즈 무드를 극도로 느리게 늘려 놓은 듯한, 젖은 밤거리 같은 앨범이에요. Portishead의 Dummy처럼 축축한 공기를 좋아한다면 빗소리와 완벽하게 어울려요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/08/08/0a08084a-baf5-85c7-1919-1911e04f0387/5414939949548_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/sunset-mission/1161075107"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "이상은",
-      "album": "공무도하가",
-      "year": 1995,
+      "artist": "Ulrich Schnauss",
+      "album": "A Strangely Isolated Place",
+      "year": 2003,
       "genres": [
-        "Art Pop",
-        "Ambient Pop"
+        "Shoegaze",
+        "Ambient Pop",
+        "IDM"
       ],
-      "reason": "90년대 한국 가요 중 가장 신비롭고 고요한 앨범으로, Lily Chou-Chou의 呼吸 같은 몽환을 우리말로 들을 수 있어요. 눈 내리는 날 창가에서 들으면 시간이 멈춘 듯해요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bc/77/91/bc779143-9514-48e0-7559-e4f94f1d946c/886444795159.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/%EA%B3%B5%EB%AC%B4%EB%8F%84%ED%95%98%EA%B0%80/1493950641"
+      "reason": "Souvlaki의 몽롱한 기타 벽을 전자음으로 재구성한 듯한, 차갑고 반짝이는 앨범이에요. 눈 내리는 창밖처럼 고요하면서도 Loveless 같은 포근한 소리의 안개가 있어요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/ed/78/0bed7876-d4cb-b89d-fa36-42f70af1c51a/5051083142939_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/a-strangely-isolated-place/1500629315"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "Leon Ware",
-      "album": "Musical Massage",
-      "year": 1976,
+      "artist": "Joyce",
+      "album": "Feminina",
+      "year": 1980,
       "genres": [
-        "Soul",
-        "Quiet Storm"
+        "MPB",
+        "Bossa Nova",
+        "Jazz Samba"
       ],
-      "reason": "Marvin Gaye의 I Want You를 만든 장본인이 직접 부른 부드러운 소울 숨은 명반이에요. Steve Lacy와 Daniel Caesar를 좋아한다면 이 따뜻한 그루브에 바로 녹아들 거예요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/2f/19/202f1920-131e-8d65-4f49-0b6a655e53f0/00044001899928.rgb.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/musical-massage-expanded-edition/1443997230"
+      "reason": "Herbie Hancock의 Maiden Voyage 같은 재즈 감각을 브라질의 햇살로 물들인 숨은 MPB 명반이에요. Frank Ocean의 Blonde처럼 부드러운 보컬의 온기를 좋아한다면 포근하게 스며들 거예요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/a8/4e/0ea84e8a-cd04-44d3-bc00-75092078f273/26UM1IM14388.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/f%C3%A9minina/713879356"
     }
   }
 }
