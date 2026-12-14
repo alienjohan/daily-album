@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T18:03:27+09:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T18:28:29+09:00",
   "moods": [
     {
-      "id": "banger",
-      "label": "Banger"
+      "id": "melancholy",
+      "label": "Melancholy"
     },
     {
       "id": "rain",
@@ -20,63 +20,63 @@
     }
   ],
   "picks": {
-    "banger": {
-      "mood": "banger",
-      "mood_label": "Banger",
-      "artist": "Paris Texas",
-      "album": "Boy Anonymous",
-      "year": 2021,
+    "melancholy": {
+      "mood": "melancholy",
+      "mood_label": "Melancholy",
+      "artist": "Spain",
+      "album": "The Blue Moods of Spain",
+      "year": 1995,
       "genres": [
-        "Experimental Hip Hop",
-        "Rap Rock"
+        "Slowcore",
+        "Sadcore"
       ],
-      "reason": "펑크 기타와 랩이 뒤엉킨 짧고 굵은 EP로, Death Grips와 Geese 사이 어딘가의 날것 같은 에너지가 있어요. JPEGMAFIA의 I LAY DOWN MY LIFE FOR YOU처럼 록과 힙합을 오가는 쾌감을 줘요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/0f/7e/ee0f7e25-bae3-5fda-836e-e0c391868d4f/198391666179.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/boy-anonymous/1738110824"
+      "reason": "재즈의 느린 호흡을 품은 슬로코어 숨은 고전으로, 'Spiritual' 한 곡만으로도 밤이 길어져요. Damien Rice의 O처럼 고요하게 무너지는 감정을 좋아하시면 딱이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3d/19/2d/3d192d0a-c523-42be-48d1-b3f15df5e8a0/mzi.bistmfgj.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/the-blue-moods-of-spain/162551295"
     },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Bohren & der Club of Gore",
-      "album": "Sunset Mission",
-      "year": 2000,
+      "artist": "Hope Sandoval & The Warm Inventions",
+      "album": "Bavarian Fruit Bread",
+      "year": 2001,
       "genres": [
-        "Dark Jazz",
-        "Ambient"
+        "Dream Pop",
+        "Slowcore"
       ],
-      "reason": "Speak No Evil의 어두운 재즈 무드를 극도로 느리게 늘려 놓은 듯한, 젖은 밤거리 같은 앨범이에요. Portishead의 Dummy처럼 축축한 공기를 좋아한다면 빗소리와 완벽하게 어울려요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/08/08/0a08084a-baf5-85c7-1919-1911e04f0387/5414939949548_cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/sunset-mission/1161075107"
+      "reason": "Mazzy Star의 보컬이 MBV의 Colm Ó Cíosóig와 만든, 빗소리처럼 흐릿하고 따뜻한 드림팝이에요. Souvlaki와 Loveless를 좋아하신다면 그 연결고리까지 반가울 거예요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/b7/5d/86b75de5-5781-f9f6-6038-8a5d80f57f17/887158617966_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/bavarian-fruit-bread/730848986"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "Ulrich Schnauss",
-      "album": "A Strangely Isolated Place",
-      "year": 2003,
+      "artist": "Sóley",
+      "album": "We Sink",
+      "year": 2011,
       "genres": [
-        "Shoegaze",
+        "Chamber Pop",
         "Ambient Pop",
-        "IDM"
+        "Folktronica"
       ],
-      "reason": "Souvlaki의 몽롱한 기타 벽을 전자음으로 재구성한 듯한, 차갑고 반짝이는 앨범이에요. 눈 내리는 창밖처럼 고요하면서도 Loveless 같은 포근한 소리의 안개가 있어요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/ed/78/0bed7876-d4cb-b89d-fa36-42f70af1c51a/5051083142939_cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/a-strangely-isolated-place/1500629315"
+      "reason": "Seabear 출신 아이슬란드 싱어송라이터의 차갑고 동화 같은 데뷔작이에요. Ágætis byrjun과 ( )의 북유럽 겨울 감성을 좀 더 작고 아늑하게 담았어요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/95/0e/81950e6a-69bd-1f44-c38f-e457468c4a1a/880918010724.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/we-sink/452619920"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "Joyce",
-      "album": "Feminina",
-      "year": 1980,
+      "artist": "cero",
+      "album": "Obscure Ride",
+      "year": 2015,
       "genres": [
-        "MPB",
-        "Bossa Nova",
-        "Jazz Samba"
+        "Neo-Soul",
+        "Japanese Indie Pop",
+        "City Pop"
       ],
-      "reason": "Herbie Hancock의 Maiden Voyage 같은 재즈 감각을 브라질의 햇살로 물들인 숨은 MPB 명반이에요. Frank Ocean의 Blonde처럼 부드러운 보컬의 온기를 좋아한다면 포근하게 스며들 거예요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/a8/4e/0ea84e8a-cd04-44d3-bc00-75092078f273/26UM1IM14388.rgb.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/f%C3%A9minina/713879356"
+      "reason": "네오소울과 시티팝을 도쿄 인디 감성으로 엮은 햇살 같은 앨범이에요. Lamp의 恋人へ와 Steve Lacy의 그루브를 모두 좋아하신다면 완벽한 접점이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/45/cd/8c45cd2f-1145-0746-4fd0-e526bf3c73a9/4538182529881.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/obscure-ride/994807575"
     }
   }
 }

@@ -304,5 +304,29 @@
     "mood": "warm",
     "artist": "Joyce",
     "album": "Feminina"
+  },
+  {
+    "date": "2026-12-14",
+    "mood": "melancholy",
+    "artist": "Spain",
+    "album": "The Blue Moods of Spain"
+  },
+  {
+    "date": "2026-12-14",
+    "mood": "rain",
+    "artist": "Hope Sandoval & The Warm Inventions",
+    "album": "Bavarian Fruit Bread"
+  },
+  {
+    "date": "2026-12-14",
+    "mood": "snow",
+    "artist": "Sóley",
+    "album": "We Sink"
+  },
+  {
+    "date": "2026-12-14",
+    "mood": "warm",
+    "artist": "cero",
+    "album": "Obscure Ride"
   }
 ]
