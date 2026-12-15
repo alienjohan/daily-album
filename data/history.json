@@ -328,5 +328,23 @@
     "mood": "warm",
     "artist": "cero",
     "album": "Obscure Ride"
+  },
+  {
+    "date": "2026-12-16",
+    "mood": "rain",
+    "artist": "toe",
+    "album": "the book about my idle plot on a vague anxiety"
+  },
+  {
+    "date": "2026-12-16",
+    "mood": "snow",
+    "artist": "The Radio Dept.",
+    "album": "Lesser Matters"
+  },
+  {
+    "date": "2026-12-16",
+    "mood": "warm",
+    "artist": "Ned Doheny",
+    "album": "Hard Candy"
   }
 ]
