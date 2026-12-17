@@ -346,5 +346,29 @@
     "mood": "warm",
     "artist": "Ned Doheny",
     "album": "Hard Candy"
+  },
+  {
+    "date": "2026-12-17",
+    "mood": "banger",
+    "artist": "이디오테잎",
+    "album": "11111101"
+  },
+  {
+    "date": "2026-12-17",
+    "mood": "rain",
+    "artist": "Rachel's",
+    "album": "Music for Egon Schiele"
+  },
+  {
+    "date": "2026-12-17",
+    "mood": "snow",
+    "artist": "Eluvium",
+    "album": "Copia"
+  },
+  {
+    "date": "2026-12-17",
+    "mood": "warm",
+    "artist": "유재하",
+    "album": "사랑하기 때문에"
   }
 ]

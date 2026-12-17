@@ -1,7 +1,11 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:22:18+09:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:45:45+09:00",
   "moods": [
+    {
+      "id": "banger",
+      "label": "Banger"
+    },
     {
       "id": "rain",
       "label": "Rainy Day"
@@ -16,49 +20,61 @@
     }
   ],
   "picks": {
+    "banger": {
+      "mood": "banger",
+      "mood_label": "Banger",
+      "artist": "이디오테잎",
+      "album": "11111101",
+      "year": 2011,
+      "genres": [
+        "Electronic Rock",
+        "Big Beat"
+      ],
+      "reason": "《Dig Your Own Hole》의 빅비트 쾌감을 라이브 드럼과 신스로 재현한 한국 인디 일렉트로닉 명반이에요. Chemical Brothers를 좋아한다면 첫 곡부터 몸이 먼저 반응할 거예요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/4d/8d/514d8d07-8550-aa97-778c-f97997eec4a0/191222001255.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/11111101/6793943400"
+    },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "toe",
-      "album": "the book about my idle plot on a vague anxiety",
-      "year": 2005,
+      "artist": "Rachel's",
+      "album": "Music for Egon Schiele",
+      "year": 1996,
       "genres": [
-        "Math Rock",
+        "Chamber Music",
         "Post-Rock"
       ],
-      "reason": "American Football과 Tortoise 『TNT』의 섬세한 기타·드럼 인터플레이를 일본 특유의 정교함으로 풀어낸 앨범이에요. 빗소리 위로 촘촘히 떨어지는 기타 아르페지오가 축축한 오후에 잘 어울려요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/91/3d/20913d33-3544-2496-fb5b-1cfaa0487fa6/4538182201770.png/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/the-book-about-my-idle-plot-on-a-vague-anxiety/532411256"
+      "reason": "Slint·Tortoise와 같은 루이빌·시카고 계보에서 나온 피아노와 현악 중심의 포스트록이에요. 빗소리와 겹치면 《TNT》보다 한층 차분하고 축축한 공기를 만들어줘요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/ad/30/f5/ad30f55d-482d-5742-03ba-1901484b054b/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/music-for-egon-schiele/1120147626"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "The Radio Dept.",
-      "album": "Lesser Matters",
-      "year": 2003,
+      "artist": "Eluvium",
+      "album": "Copia",
+      "year": 2007,
       "genres": [
-        "Dream Pop",
-        "Shoegaze",
-        "Indie Pop"
+        "Ambient",
+        "Modern Classical"
       ],
-      "reason": "The Jesus and Mary Chain 『Psychocandy』의 노이즈와 Slowdive 『Souvlaki』의 몽환을 스웨덴식 차가운 로파이로 녹인 앨범이에요. 눈 덮인 북유럽 거리처럼 희뿌옇고 아름다워요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/fa/68/b2fa68d0-28af-d77f-3b73-bd0993aa1b60/70062.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/us/album/lesser-matters/1519047360"
+      "reason": "Sigur Rós의 《( )》처럼 느리게 부풀어 오르는 소리를 좋아한다면 이 피아노와 금관의 앰비언트가 눈 오는 날 완벽해요. 고요하지만 감정의 밀도는 꽤 높은 앨범이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/d5/61/89/mzi.bksamgig.tif/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/copia/319144519"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "Ned Doheny",
-      "album": "Hard Candy",
-      "year": 1976,
+      "artist": "유재하",
+      "album": "사랑하기 때문에",
+      "year": 1987,
       "genres": [
-        "Soft Rock",
-        "Blue-Eyed Soul",
-        "Yacht Rock"
+        "Korean Ballad",
+        "Soft Rock"
       ],
-      "reason": "Steve Lacy와 Daniel Caesar의 부드러운 소울 감각을 70년대 캘리포니아 햇살로 옮겨 놓은 숨은 명반이에요. 느긋한 기타 그루브가 따뜻한 날 산책길에 딱이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b3/6b/c1/b36bc10c-f226-ef6f-153e-a3dec83dcc5d/mzi.ylqvemmq.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/hard-candy/296470139"
+      "reason": "전람회 《Exhibition》을 좋아한다면 90년대 한국 가요의 뿌리가 된 이 유일한 앨범을 꼭 들어봐야 해요. 따뜻한 편곡과 담백한 목소리가 햇살 좋은 날에 포근하게 감싸줘요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/cc/58/e3cc58cf-8eb1-7a6c-a51c-23b2c6b16b32/8809717513467.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/%EC%82%AC%EB%9E%91%ED%95%98%EA%B8%B0-%EB%95%8C%EB%AC%B8%EC%97%90/1528476086"
     }
   }
 }
