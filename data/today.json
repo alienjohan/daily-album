@@ -1,11 +1,7 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T10:45:45+09:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:22:53+09:00",
   "moods": [
-    {
-      "id": "banger",
-      "label": "Banger"
-    },
     {
       "id": "rain",
       "label": "Rainy Day"
@@ -20,61 +16,46 @@
     }
   ],
   "picks": {
-    "banger": {
-      "mood": "banger",
-      "mood_label": "Banger",
-      "artist": "이디오테잎",
-      "album": "11111101",
-      "year": 2011,
-      "genres": [
-        "Electronic Rock",
-        "Big Beat"
-      ],
-      "reason": "《Dig Your Own Hole》의 빅비트 쾌감을 라이브 드럼과 신스로 재현한 한국 인디 일렉트로닉 명반이에요. Chemical Brothers를 좋아한다면 첫 곡부터 몸이 먼저 반응할 거예요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/4d/8d/514d8d07-8550-aa97-778c-f97997eec4a0/191222001255.png/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/11111101/6793943400"
-    },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Rachel's",
-      "album": "Music for Egon Schiele",
+      "artist": "Sneaker Pimps",
+      "album": "Becoming X",
       "year": 1996,
       "genres": [
-        "Chamber Music",
-        "Post-Rock"
+        "Trip Hop",
+        "Electronic"
       ],
-      "reason": "Slint·Tortoise와 같은 루이빌·시카고 계보에서 나온 피아노와 현악 중심의 포스트록이에요. 빗소리와 겹치면 《TNT》보다 한층 차분하고 축축한 공기를 만들어줘요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/ad/30/f5/ad30f55d-482d-5742-03ba-1901484b054b/cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/music-for-egon-schiele/1120147626"
+      "reason": "Portishead의 Dummy를 좋아한다면 같은 시기 영국 트립합의 더 차갑고 팝적인 갈래로 이어지는 앨범이에요. 젖은 도시 풍경 같은 비트와 보컬이 비 오는 날에 잘 어울려요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/6f/10/736f1074-17b1-4c90-a317-e6ee85f2f774/5016958091101.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/becoming-x/1726639434"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "Eluvium",
-      "album": "Copia",
+      "artist": "For a Minor Reflection",
+      "album": "Höldum í átt að óreiðu",
       "year": 2007,
       "genres": [
-        "Ambient",
-        "Modern Classical"
+        "Post-Rock"
       ],
-      "reason": "Sigur Rós의 《( )》처럼 느리게 부풀어 오르는 소리를 좋아한다면 이 피아노와 금관의 앰비언트가 눈 오는 날 완벽해요. 고요하지만 감정의 밀도는 꽤 높은 앨범이에요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/d5/61/89/mzi.bksamgig.tif/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/copia/319144519"
+      "reason": "Sigur Rós의 ( )와 같은 아이슬란드의 차가운 공기를 머금은 젊은 포스트록 밴드의 데뷔작이에요. 고요하게 쌓이다 눈보라처럼 터지는 전개가 겨울날에 잘 맞아요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/3f/90/mzi.qjnwmrxt.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/h%C3%B6ldum-%C3%AD-%C3%A1tt-a%C3%B0-%C3%B3rei%C3%B0u/381001745"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "유재하",
-      "album": "사랑하기 때문에",
-      "year": 1987,
+      "artist": "Shuggie Otis",
+      "album": "Inspiration Information",
+      "year": 1974,
       "genres": [
-        "Korean Ballad",
-        "Soft Rock"
+        "Psychedelic Soul",
+        "Funk"
       ],
-      "reason": "전람회 《Exhibition》을 좋아한다면 90년대 한국 가요의 뿌리가 된 이 유일한 앨범을 꼭 들어봐야 해요. 따뜻한 편곡과 담백한 목소리가 햇살 좋은 날에 포근하게 감싸줘요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/cc/58/e3cc58cf-8eb1-7a6c-a51c-23b2c6b16b32/8809717513467.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/%EC%82%AC%EB%9E%91%ED%95%98%EA%B8%B0-%EB%95%8C%EB%AC%B8%EC%97%90/1528476086"
+      "reason": "Steve Lacy의 Oh Yeah?와 Frank Ocean의 침실형 소울이 떠오르는, 혼자 만든 몽롱하고 따뜻한 70년대 소울이에요. 오후 햇살 아래서 들으면 공기가 부드럽게 데워져요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/cf/99/72/cf99726d-5c5d-8b53-c9ad-0d606f7a4570/886443388758.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/inspiration-information-wings-of-love/608660313"
     }
   }
 }

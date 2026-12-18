@@ -370,5 +370,23 @@
     "mood": "warm",
     "artist": "유재하",
     "album": "사랑하기 때문에"
+  },
+  {
+    "date": "2026-12-18",
+    "mood": "rain",
+    "artist": "Sneaker Pimps",
+    "album": "Becoming X"
+  },
+  {
+    "date": "2026-12-18",
+    "mood": "snow",
+    "artist": "For a Minor Reflection",
+    "album": "Höldum í átt að óreiðu"
+  },
+  {
+    "date": "2026-12-18",
+    "mood": "warm",
+    "artist": "Shuggie Otis",
+    "album": "Inspiration Information"
   }
 ]
