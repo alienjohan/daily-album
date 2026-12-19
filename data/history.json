@@ -388,5 +388,35 @@
     "mood": "warm",
     "artist": "Shuggie Otis",
     "album": "Inspiration Information"
+  },
+  {
+    "date": "2026-12-19",
+    "mood": "banger",
+    "artist": "갤럭시 익스프레스",
+    "album": "Noise On Fire"
+  },
+  {
+    "date": "2026-12-19",
+    "mood": "melancholy",
+    "artist": "Grouper",
+    "album": "Dragging a Dead Deer Up a Hill"
+  },
+  {
+    "date": "2026-12-19",
+    "mood": "rain",
+    "artist": "Laika",
+    "album": "Sounds of the Satellites"
+  },
+  {
+    "date": "2026-12-19",
+    "mood": "snow",
+    "artist": "Alcest",
+    "album": "Souvenirs d'un autre monde"
+  },
+  {
+    "date": "2026-12-19",
+    "mood": "warm",
+    "artist": "검정치마",
+    "album": "201"
   }
 ]

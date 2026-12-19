@@ -1,7 +1,15 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:22:53+09:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:14:52+09:00",
   "moods": [
+    {
+      "id": "banger",
+      "label": "Banger"
+    },
+    {
+      "id": "melancholy",
+      "label": "Melancholy"
+    },
     {
       "id": "rain",
       "label": "Rainy Day"
@@ -16,46 +24,77 @@
     }
   ],
   "picks": {
+    "banger": {
+      "mood": "banger",
+      "mood_label": "Banger",
+      "artist": "갤럭시 익스프레스",
+      "album": "Noise On Fire",
+      "year": 2008,
+      "genres": [
+        "Garage Rock",
+        "Punk Rock"
+      ],
+      "reason": "The Strokes의 Is This It을 더 더럽고 시끄럽게 비튼 한국 인디 개러지의 명작이에요. 볼륨을 최대로 올릴수록 진가가 나옵니다.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7a/cd/83/7acd8367-93e7-20aa-df99-be2250ac7afd/8809259906444_1400_300.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/noise-on-fire-remastered-deluxe-edition/493445850"
+    },
+    "melancholy": {
+      "mood": "melancholy",
+      "mood_label": "Melancholy",
+      "artist": "Grouper",
+      "album": "Dragging a Dead Deer Up a Hill",
+      "year": 2008,
+      "genres": [
+        "Dream Folk",
+        "Ambient Pop",
+        "Slowcore"
+      ],
+      "reason": "Slowdive의 안개 같은 사운드를 기타와 목소리만으로 축소한 듯한 고독한 앨범이에요. Have a Nice Life의 어두운 정서와도 맞닿아 있습니다.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/c4/d1/83c4d1e8-0735-ca6d-5e3e-bbbac99cef41/mzi.euplhgfk.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/dragging-a-dead-deer-up-a-hill/434319411"
+    },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Sneaker Pimps",
-      "album": "Becoming X",
-      "year": 1996,
+      "artist": "Laika",
+      "album": "Sounds of the Satellites",
+      "year": 1997,
       "genres": [
         "Trip Hop",
-        "Electronic"
+        "Post-Rock"
       ],
-      "reason": "Portishead의 Dummy를 좋아한다면 같은 시기 영국 트립합의 더 차갑고 팝적인 갈래로 이어지는 앨범이에요. 젖은 도시 풍경 같은 비트와 보컬이 비 오는 날에 잘 어울려요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/6f/10/736f1074-17b1-4c90-a317-e6ee85f2f774/5016958091101.png/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/becoming-x/1726639434"
+      "reason": "Portishead의 Dummy와 Tortoise의 TNT 사이 어딘가에 있는, 축축하고 그루비한 숨은 명반이에요. 빗소리와 함께 들으면 베이스 라인이 더 깊게 스며듭니다.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a7/95/89/a79589fe-0ca5-0a12-fd21-8e80891b18e7/5016554076229.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/sounds-of-the-satellites/7060524"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "For a Minor Reflection",
-      "album": "Höldum í átt að óreiðu",
+      "artist": "Alcest",
+      "album": "Souvenirs d'un autre monde",
       "year": 2007,
       "genres": [
-        "Post-Rock"
+        "Blackgaze",
+        "Shoegaze",
+        "Dream Pop"
       ],
-      "reason": "Sigur Rós의 ( )와 같은 아이슬란드의 차가운 공기를 머금은 젊은 포스트록 밴드의 데뷔작이에요. 고요하게 쌓이다 눈보라처럼 터지는 전개가 겨울날에 잘 맞아요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/3f/90/mzi.qjnwmrxt.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/h%C3%B6ldum-%C3%AD-%C3%A1tt-a%C3%B0-%C3%B3rei%C3%B0u/381001745"
+      "reason": "Sunbather의 원류 중 하나로, 차갑지만 눈부시게 아름다운 기타 벽이 눈 내리는 풍경과 잘 어울려요. Filosofem의 서늘함과 Loveless의 포근함을 동시에 느낄 수 있습니다.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/26/f4/6f/26f46f95-c42d-3edb-75a4-3e00c52a87e7/830.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/souvenirs-dun-autre-monde/1556156328"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "Shuggie Otis",
-      "album": "Inspiration Information",
-      "year": 1974,
+      "artist": "검정치마",
+      "album": "201",
+      "year": 2008,
       "genres": [
-        "Psychedelic Soul",
-        "Funk"
+        "Korean Indie Rock",
+        "Indie Pop"
       ],
-      "reason": "Steve Lacy의 Oh Yeah?와 Frank Ocean의 침실형 소울이 떠오르는, 혼자 만든 몽롱하고 따뜻한 70년대 소울이에요. 오후 햇살 아래서 들으면 공기가 부드럽게 데워져요.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/cf/99/72/cf99726d-5c5d-8b53-c9ad-0d606f7a4570/886443388758.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/inspiration-information-wings-of-love/608660313"
+      "reason": "The Strokes의 Room on Fire처럼 느슨하고 낭만적인 기타팝을 한국어로 들을 수 있는 앨범이에요. 햇살 좋은 날 산책하며 듣기 좋은 따뜻한 멜로디가 가득합니다.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/59/85/0b/59850bdc-1a15-bbe8-68b2-63a11e639f22/201_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/201-special-edition/1316404325"
     }
   }
 }
