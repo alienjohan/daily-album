@@ -1,11 +1,7 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T09:14:52+09:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:49:07+09:00",
   "moods": [
-    {
-      "id": "banger",
-      "label": "Banger"
-    },
     {
       "id": "melancholy",
       "label": "Melancholy"
@@ -24,77 +20,63 @@
     }
   ],
   "picks": {
-    "banger": {
-      "mood": "banger",
-      "mood_label": "Banger",
-      "artist": "갤럭시 익스프레스",
-      "album": "Noise On Fire",
-      "year": 2008,
-      "genres": [
-        "Garage Rock",
-        "Punk Rock"
-      ],
-      "reason": "The Strokes의 Is This It을 더 더럽고 시끄럽게 비튼 한국 인디 개러지의 명작이에요. 볼륨을 최대로 올릴수록 진가가 나옵니다.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7a/cd/83/7acd8367-93e7-20aa-df99-be2250ac7afd/8809259906444_1400_300.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/noise-on-fire-remastered-deluxe-edition/493445850"
-    },
     "melancholy": {
       "mood": "melancholy",
       "mood_label": "Melancholy",
-      "artist": "Grouper",
-      "album": "Dragging a Dead Deer Up a Hill",
-      "year": 2008,
+      "artist": "Labradford",
+      "album": "Mi Media Naranja",
+      "year": 1997,
       "genres": [
-        "Dream Folk",
-        "Ambient Pop",
-        "Slowcore"
+        "Post-Rock",
+        "Slowcore",
+        "Ambient"
       ],
-      "reason": "Slowdive의 안개 같은 사운드를 기타와 목소리만으로 축소한 듯한 고독한 앨범이에요. Have a Nice Life의 어두운 정서와도 맞닿아 있습니다.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/c4/d1/83c4d1e8-0735-ca6d-5e3e-bbbac99cef41/mzi.euplhgfk.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/dragging-a-dead-deer-up-a-hill/434319411"
+      "reason": "Spiderland의 정적인 긴장감을 더 느리고 어둡게 늘린 듯한 앨범이에요. Swans의 Soundtracks for the Blind처럼 공간 자체가 우울함을 만들어요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/86/81/31/868131d3-3d79-3c20-5a4d-39d04fa31fc1/dj.wzqdhcta.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/us/album/mi-media-naranja/40884238"
     },
     "rain": {
       "mood": "rain",
       "mood_label": "Rainy Day",
-      "artist": "Laika",
-      "album": "Sounds of the Satellites",
-      "year": 1997,
+      "artist": "Hooverphonic",
+      "album": "A New Stereophonic Sound Spectacular",
+      "year": 1996,
       "genres": [
         "Trip Hop",
-        "Post-Rock"
+        "Dream Pop"
       ],
-      "reason": "Portishead의 Dummy와 Tortoise의 TNT 사이 어딘가에 있는, 축축하고 그루비한 숨은 명반이에요. 빗소리와 함께 들으면 베이스 라인이 더 깊게 스며듭니다.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a7/95/89/a79589fe-0ca5-0a12-fd21-8e80891b18e7/5016554076229.png/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/sounds-of-the-satellites/7060524"
+      "reason": "Dummy와 Moon Safari 사이 어딘가에 있는 벨기에 트립합으로, 젖은 비트와 나른한 보컬이 빗소리와 잘 섞여요. Portishead보다 조금 더 드림팝 쪽이라 Souvlaki 취향과도 맞아요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/b4/bd/73/dj.toyjcymy.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/a-new-stereophonic-sound-spectacular/193767415"
     },
     "snow": {
       "mood": "snow",
       "mood_label": "Snow Day",
-      "artist": "Alcest",
-      "album": "Souvenirs d'un autre monde",
-      "year": 2007,
+      "artist": "Mojave 3",
+      "album": "Ask Me Tomorrow",
+      "year": 1995,
       "genres": [
-        "Blackgaze",
-        "Shoegaze",
-        "Dream Pop"
+        "Slowcore",
+        "Dream Pop",
+        "Alt-Country"
       ],
-      "reason": "Sunbather의 원류 중 하나로, 차갑지만 눈부시게 아름다운 기타 벽이 눈 내리는 풍경과 잘 어울려요. Filosofem의 서늘함과 Loveless의 포근함을 동시에 느낄 수 있습니다.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/26/f4/6f/26f46f95-c42d-3edb-75a4-3e00c52a87e7/830.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/souvenirs-dun-autre-monde/1556156328"
+      "reason": "Souvlaki 이후 Slowdive 멤버들이 만든 앨범으로, 슈게이즈의 소음을 걷어내고 차갑고 고요한 아름다움만 남겼어요. 눈 내리는 창밖을 보며 듣기 딱 좋아요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/2a/09/4e2a0910-21c3-5119-6fb4-03756e16d53c/191400082663.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/ask-me-tomorrow-2026-remaster/6773807964"
     },
     "warm": {
       "mood": "warm",
       "mood_label": "Warm Day",
-      "artist": "검정치마",
-      "album": "201",
-      "year": 2008,
+      "artist": "南佳孝",
+      "album": "SOUTH OF THE BORDER",
+      "year": 1978,
       "genres": [
-        "Korean Indie Rock",
-        "Indie Pop"
+        "City Pop",
+        "Bossa Nova"
       ],
-      "reason": "The Strokes의 Room on Fire처럼 느슨하고 낭만적인 기타팝을 한국어로 들을 수 있는 앨범이에요. 햇살 좋은 날 산책하며 듣기 좋은 따뜻한 멜로디가 가득합니다.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/59/85/0b/59850bdc-1a15-bbe8-68b2-63a11e639f22/201_cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/kr/album/201-special-edition/1316404325"
+      "reason": "Lamp와 Fishmans를 좋아한다면 보사노바와 시티팝이 섞인 이 숨은 명반이 딱이에요. 나른하고 따뜻한 남국의 오후 같은 앨범이에요.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/90/c7/f890c707-7f48-e22a-9e58-7a6042469fd6/jacket_MHXX01160B00Z_550.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/kr/album/south-of-the-border/1536921103"
     }
   }
 }

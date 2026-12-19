@@ -418,5 +418,29 @@
     "mood": "warm",
     "artist": "검정치마",
     "album": "201"
+  },
+  {
+    "date": "2026-12-20",
+    "mood": "melancholy",
+    "artist": "Labradford",
+    "album": "Mi Media Naranja"
+  },
+  {
+    "date": "2026-12-20",
+    "mood": "rain",
+    "artist": "Hooverphonic",
+    "album": "A New Stereophonic Sound Spectacular"
+  },
+  {
+    "date": "2026-12-20",
+    "mood": "snow",
+    "artist": "Mojave 3",
+    "album": "Ask Me Tomorrow"
+  },
+  {
+    "date": "2026-12-20",
+    "mood": "warm",
+    "artist": "南佳孝",
+    "album": "SOUTH OF THE BORDER"
   }
 ]
